@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-01T16:18:14+09:00",
-  "last_mode": "urgent",
+  "generated_at": "2026-12-01T18:40:59+09:00",
+  "last_mode": "cleanup",
   "stats": {
     "catalog_courses": 20538,
     "collected_courses": 20438,
-    "displayed_courses": 3706,
+    "displayed_courses": 3708,
     "transport_supported_courses": 15185,
     "excluded_kanto_only_courses": 4013,
-    "excluded_closed_courses": 4698,
-    "excluded_expired_courses": 1624,
+    "excluded_closed_courses": 4695,
+    "excluded_expired_courses": 1625,
     "excluded_science_only_courses": 1144,
     "amount_known_courses": 1772,
-    "amount_unlimited_courses": 338,
-    "amount_unknown_courses": 1596,
+    "amount_unlimited_courses": 339,
+    "amount_unknown_courses": 1597,
     "excluded_no_transport_courses": 5253,
     "discovered_links_this_run": 0,
     "new_courses_this_run": 0,
-    "details_attempted_this_run": 100,
-    "details_checked_this_run": 99,
-    "details_closed_this_run": 1,
+    "details_attempted_this_run": 150,
+    "details_checked_this_run": 23,
+    "details_closed_this_run": 127,
     "detail_failures_this_run": 0,
     "database_courses": 20438
   },
@@ -51482,6 +51482,63 @@
       "kanto_only": false
     },
     {
+      "id": "corp:85679:course:y33Mq",
+      "company": "中外テクノス(株)",
+      "course": "安全・安心を守る/総合検査企業の２DAYS仕事体験",
+      "industries": [
+        "専門コンサルティング",
+        "建設コンサルタント",
+        "機械設計",
+        "検査・整備・メンテナンス",
+        "受託開発"
+      ],
+      "locations": [
+        "愛知県",
+        "大阪府",
+        "兵庫県",
+        "広島県",
+        "福岡県"
+      ],
+      "event_dates": [
+        "2027-02-04",
+        "2027-02-05",
+        "2027-02-25",
+        "2027-02-26",
+        "2027-03-11",
+        "2027-03-12"
+      ],
+      "schedule_text": "・開催時期 2月4日～2月5日、2月25日～2月26日、3月11日～3月12日 ・実施日数 2～4日",
+      "deadline_text": "2027年1月11日",
+      "deadline": "2027-01-11",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 宿泊が必要な場合は、宿泊先をご用意いたします",
+      "eligibility_text": "大学院理系/大学院文系/大学文系/大学理系/高専",
+      "first_seen": "2026-07-19T03:03:04+09:00",
+      "last_checked": "2026-12-01T18:46:54+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "082-295-2222"
+      ],
+      "contact_homepages": [
+        "https://www.chugai-tec.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-01T18:46:54+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=85679&optNo=y33Mq",
+      "implementation_types": [
+        "仕事体験"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
       "id": "corp:54694:course:X4vZI",
       "company": "井上定(株)",
       "course": "【1day】営業職を体験しよう！お客様のニーズに合った商品提案体験 ※交通費支給",
@@ -52091,6 +52148,54 @@
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=103362&optNo=x4p4l",
       "implementation_types": [
         "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:96948:course:nzeWs",
+      "company": "(株)松阪電子計算センター",
+      "course": "インフラエンジニア体験コース",
+      "industries": [
+        "情報処理",
+        "ソフトウエア",
+        "受託開発",
+        "商社（ソフトウエア）",
+        "専門コンサルティング"
+      ],
+      "locations": [
+        "三重県"
+      ],
+      "event_dates": [
+        "2027-02-08"
+      ],
+      "schedule_text": "・開催時期 2月8日～10日 ・実施日数 2～4日",
+      "deadline_text": "2027年1月18日",
+      "deadline": "2027-01-18",
+      "transport_type": "unlimited",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 公共交通機関利用の場合実費支給（上限有）",
+      "amount_analysis_status": "unlimited",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 1日4000円",
+      "eligibility_text": "特になし",
+      "first_seen": "2026-07-19T04:24:34+09:00",
+      "last_checked": "2026-12-01T18:45:33+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "mecsaiyo@matsusaka.co.jp"
+      ],
+      "contact_phones": [
+        "0598-51-3515"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-01T18:45:33+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=96948&optNo=nzeWs",
+      "implementation_types": [
+        "仕事体験"
       ],
       "science_only": false,
       "kanto_only": false
