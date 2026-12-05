@@ -1,28 +1,2820 @@
 {
-  "generated_at": "2026-12-05T16:57:12+09:00",
-  "last_mode": "refresh",
+  "generated_at": "2026-12-05T19:45:57+09:00",
+  "last_mode": "discover",
   "stats": {
-    "catalog_courses": 20672,
-    "collected_courses": 20571,
+    "catalog_courses": 20706,
+    "collected_courses": 20605,
     "displayed_courses": 3642,
-    "transport_supported_courses": 15202,
-    "excluded_kanto_only_courses": 4021,
-    "excluded_closed_courses": 4728,
+    "transport_supported_courses": 15211,
+    "excluded_kanto_only_courses": 4027,
+    "excluded_closed_courses": 4729,
     "excluded_expired_courses": 1668,
-    "excluded_science_only_courses": 1143,
-    "amount_known_courses": 1760,
-    "amount_unlimited_courses": 322,
+    "excluded_science_only_courses": 1145,
+    "amount_known_courses": 1761,
+    "amount_unlimited_courses": 321,
     "amount_unknown_courses": 1560,
-    "excluded_no_transport_courses": 5369,
-    "discovered_links_this_run": 0,
-    "new_courses_this_run": 0,
-    "details_attempted_this_run": 350,
-    "details_checked_this_run": 344,
-    "details_closed_this_run": 6,
+    "excluded_no_transport_courses": 5394,
+    "discovered_links_this_run": 1205,
+    "new_courses_this_run": 34,
+    "details_attempted_this_run": 60,
+    "details_checked_this_run": 60,
+    "details_closed_this_run": 0,
     "detail_failures_this_run": 0,
-    "database_courses": 20571
+    "database_courses": 20605
   },
   "items": [
+    {
+      "id": "corp:746:course:MfHez",
+      "company": "NECネッツエスアイ(株)",
+      "course": "【まずはここから！社風＆会社理解】NECネッツエスアイ入門セミナー/1dayプログラム",
+      "industries": [
+        "情報処理",
+        "通信・インフラ",
+        "ソフトウエア",
+        "設備工事・設備設計",
+        "セキュリティ"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年8月～2027年2月 毎月1回以上実施予定 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:48:42+09:00",
+      "last_checked": "2026-12-05T19:48:42+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "0120-45-2300"
+      ],
+      "contact_homepages": [
+        "https://www.nesic.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:42+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=746&optNo=MfHez",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:95328:course:QYqm2",
+      "company": "三菱電機ビルソリューションズ(株)",
+      "course": "職場実習型インターンシップ【対面開催】",
+      "industries": [
+        "輸送用機器（船舶・航空・宇宙関連など）",
+        "ビル施設管理・メンテナンス",
+        "設備工事・設備設計",
+        "その他電子・電気関連"
+      ],
+      "locations": [
+        "愛知県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年8月、9月、2027年2月 ・実施日数 5日～2週間未満",
+      "deadline_text": "2027年2月27日",
+      "deadline": "2027-02-27",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 通勤時間120分以上を目安",
+      "eligibility_text": "四年生大学・修士の方",
+      "first_seen": "2026-12-05T19:48:39+09:00",
+      "last_checked": "2026-12-05T19:48:39+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "Saiyo.Building-Solutions@nk.MitsubishiElectric.co.jp"
+      ],
+      "contact_phones": [
+        "03-3201-8070"
+      ],
+      "contact_homepages": [
+        "https://www.mebs.co.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:39+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=95328&optNo=QYqm2",
+      "implementation_types": [
+        "インターンシップ"
+      ]
+    },
+    {
+      "id": "corp:95743:course:zNRIV",
+      "company": "(株)三友ファシリティーズデザイン",
+      "course": "設備設計を体験してみよう【フリープログラム】",
+      "industries": [
+        "建築設計"
+      ],
+      "locations": [
+        "長野県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 10月～2月の期間中、毎月2回開催予定 ・実施日数 2～4日 ・詳細 ご希望に合わせて体験の期間を設定いたします。",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "limit",
+      "transport_amount": 30000,
+      "transport_available": true,
+      "transport_original": "支給あり 交通費：支給 ・通勤費支給 ・遠方からの旅費は一部支給（宿泊費と合わせて上限30,000円）",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 遠方からの学生は、交通費と合わせて上限30,000円",
+      "eligibility_text": "設備設計を学んでいる方 建築を専攻している方 電気・機械を専攻している方 設備設計に興味がある方",
+      "first_seen": "2026-12-05T19:48:36+09:00",
+      "last_checked": "2026-12-05T19:48:36+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyo@sanyu-setsubi.co.jp"
+      ],
+      "contact_phones": [
+        "026-296-7300"
+      ],
+      "contact_homepages": [
+        "https://www.sanyu-setsubi.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:36+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=95743&optNo=zNRIV",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:112853:course:yO35z",
+      "company": "ジーアンドエスエンジニアリング(株)",
+      "course": "【東京支社】建設コンサルタントの業務体験！",
+      "industries": [
+        "建設コンサルタント",
+        "専門コンサルティング"
+      ],
+      "locations": [
+        "東京都"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 1月下旬、2月上旬開催予定 ・実施日数 5日～2週間未満",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "limit",
+      "transport_amount": 10000,
+      "transport_available": true,
+      "transport_original": "支給あり 交通費支給有/１日あたり上限10,000円まで",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "条件等は、ございません。",
+      "first_seen": "2026-12-05T19:48:34+09:00",
+      "last_checked": "2026-12-05T19:48:34+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "tokyosisya@gands.co.jp"
+      ],
+      "contact_phones": [
+        "03-5378-5800"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:48:34+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112853&optNo=yO35z",
+      "implementation_types": [
+        "インターンシップ"
+      ]
+    },
+    {
+      "id": "corp:107697:course:d799d",
+      "company": "中電環境テクノス(株)【中国電力グループ】",
+      "course": "１Ｄａｙ仕事体験／技術職対象【理系】",
+      "industries": [
+        "環境・リサイクル",
+        "設備工事・設備設計",
+        "ビル施設管理・メンテナンス"
+      ],
+      "locations": [
+        "島根県",
+        "岡山県",
+        "山口県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年10月下旬、11月下旬、12月上旬、2027年1月下旬、2月中旬で開催予定 ※個別調整いたします。 ・実施日数 1日",
+      "deadline_text": "2027年2月10日",
+      "deadline": "2027-02-10",
+      "transport_type": "unlimited",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり １人当たりの交通方法を確認し、実費を支給いたします。 ただし遠方の場合は個別に相談させていただきます。",
+      "amount_analysis_status": "unlimited",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 前泊が必要な場合はご相談ください。",
+      "eligibility_text": "大学院、大学、高等専門学校在籍で理系専攻の方",
+      "first_seen": "2026-12-05T19:48:31+09:00",
+      "last_checked": "2026-12-05T19:48:31+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "recruit-tech@tec.gr.energia.co.jp"
+      ],
+      "contact_phones": [
+        "070-7575-8896"
+      ],
+      "contact_homepages": [
+        "https://www.e-ckt.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:31+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=107697&optNo=d799d",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:241069:course:Fb3tp",
+      "company": "(株)ヤマタケ創建",
+      "course": "【5Ｄａｙｓ】施工管理のリアルを体感するインターンシップコース",
+      "industries": [
+        "建設",
+        "住宅",
+        "建築設計",
+        "住宅（リフォーム）",
+        "空間デザイン"
+      ],
+      "locations": [
+        "滋賀県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 ６月～2月 ・実施日数 5日～2週間未満",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし 当社最寄り駅まで送迎あり",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "特になし",
+      "first_seen": "2026-12-05T19:48:28+09:00",
+      "last_checked": "2026-12-05T19:48:28+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "kato@yamatake-sohken.com",
+        "nisiwaki@yamatake-sohken.com"
+      ],
+      "contact_phones": [
+        "0748-57-1100"
+      ],
+      "contact_homepages": [
+        "http://www.yamatake-sohken.com"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:28+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=241069&optNo=Fb3tp",
+      "implementation_types": [
+        "インターンシップ"
+      ]
+    },
+    {
+      "id": "corp:221396:course:-5J1a",
+      "company": "(株)石井設計",
+      "course": "★☆創立100年企業★☆「石井設計」がわかるインターンシップ",
+      "industries": [
+        "建築設計",
+        "設備工事・設備設計",
+        "空間デザイン",
+        "建設コンサルタント"
+      ],
+      "locations": [
+        "群馬県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 10月から2月にかけて長期期間中に開催いたします ・実施日数 5日～2週間未満 ・詳細 5日間の実施を予定しております（その他の日程も相談に応じて開催いたします）",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 遠方（県外）の場合金額については要相談",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "・大学院理系/大学理系 ・対象学科：建築系学科、電気工学系学科、環境工学系学科 等建築系学科の方",
+      "first_seen": "2026-12-05T19:48:25+09:00",
+      "last_checked": "2026-12-05T19:48:25+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "yamada.risa@ishii-g.jp"
+      ],
+      "contact_phones": [
+        "027-221-1717"
+      ],
+      "contact_homepages": [
+        "https://www.ishii-g.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:25+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=221396&optNo=-5J1a",
+      "implementation_types": [
+        "インターンシップ"
+      ]
+    },
+    {
+      "id": "corp:274763:course:QkFW6",
+      "company": "(株)マイナビパートナーズ",
+      "course": "【東京開催/オンライン開催】実務体験しながら学べる有給プログラム！有名企業に内定者多数輩出！",
+      "industries": [
+        "人材派遣・人材紹介",
+        "各種ビジネスサービス・BPO"
+      ],
+      "locations": [
+        "東京都",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年12月～2027年12月 ・実施日数 2カ月以上 ・詳細 12カ月以上",
+      "deadline_text": "2027年1月5日",
+      "deadline": "2027-01-05",
+      "transport_type": "limit",
+      "transport_amount": 20000,
+      "transport_available": true,
+      "transport_original": "支給あり 上限：毎月20,000円まで",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "以下の条件を満たす方で、この12ヵ月の仕事体験プログラムを通じて社会人の基礎となるビジネスコミュニケーションや基本的なスキルを獲得し、真剣にキャリアについて考えたいという強い熱意を持っている方。 ・大学・大学院に在学中の方（学年不問）あるいは卒業2年以内（就労経験ありなし不問）の方 ・障害者手帳をお持ちの方（取得予定の方・申請中の方も含む） ・1日最低3.5時間の勤務が可能で、週10時間以上の時間確保が可能な方 ・原則、介助者なしで公共交通機関を使用し、実施場所まで通うことができ、プログラムへの参加が可能な方 （個別に配慮相談を致します） ・会社のガイドや研修内容を踏まえて、PCを使って作業を行うことが可能な方 ・12ヶ月間の長期プログラムを通して成長したい（長期間でもギブアップしない）という想いをお持ちの方 ※大学1,2年生の方も積極的に受けられる長期プログラムになります。 ※手話通訳／字幕を含む情報保障をご希望の方は、本ページ下部に記載の「長期インターンシップ」問い合わせ窓口までご連絡ください",
+      "first_seen": "2026-12-05T19:48:22+09:00",
+      "last_checked": "2026-12-05T19:48:22+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "mpt-careerpro@mynavi.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://mpt-shoukai.mynavi.jp/",
+        "https://mpt.mynavi.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:22+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=274763&optNo=QkFW6",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:294254:course:VzP5B",
+      "company": "福井県庁【薬剤師職】",
+      "course": "教科書ではわからない 福井県庁薬剤師の現場を体験！",
+      "industries": [
+        "官公庁・警察・消防",
+        "医療機関",
+        "調剤薬局",
+        "試験・分析・測定"
+      ],
+      "locations": [
+        "福井県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 7月～1月 毎月1回以上開催（具体的な日程は応募者の方と調整して決定） ・実施日数 1日 、 2～4日",
+      "deadline_text": "2027年1月15日",
+      "deadline": "2027-01-15",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり ・体験職場までの通勤費は別途支給します。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり ・県外の方など、必要な場合は宿泊先を県で用意します",
+      "eligibility_text": "薬学生であればどなたでも参加可能です。 勤務日数も相談に応じます。",
+      "first_seen": "2026-12-05T19:48:19+09:00",
+      "last_checked": "2026-12-05T19:48:19+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "iyakushokuei@pref.fukui.lg.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://www.pref.fukui.lg.jp/doc/kenfukubu/seisui/fukuiyakuzaishi.html"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:19+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=294254&optNo=VzP5B",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:53918:course:EDW7v",
+      "company": "三平興業(株)",
+      "course": "製鉄プラントのメンテナンス業務体験【2ＤＡＹ】",
+      "industries": [
+        "プラント・エンジニアリング",
+        "検査・整備・メンテナンス",
+        "建設",
+        "設備工事・設備設計",
+        "鉄鋼"
+      ],
+      "locations": [
+        "広島県",
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-10-16",
+        "2026-10-20",
+        "2026-10-29",
+        "2026-11-07",
+        "2026-11-13"
+      ],
+      "schedule_text": "・開催時期 10月16日、10月20日、10月29日、11月7日、11月13日 ・実施日数 2～4日",
+      "deadline_text": "2027年2月25日",
+      "deadline": "2027-02-25",
+      "transport_type": "limit",
+      "transport_amount": 10000,
+      "transport_available": true,
+      "transport_original": "支給あり 会社規定により支給（上限1万円まで）",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学部、全学科対象",
+      "first_seen": "2026-12-05T19:48:16+09:00",
+      "last_checked": "2026-12-05T19:48:16+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "084-941-2440"
+      ],
+      "contact_homepages": [
+        "https://www.sanpeikogyo.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:16+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=53918&optNo=EDW7v",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:236693:course:gMWgd",
+      "company": "(株)イノベイションオブメディカルサービス【営業職コース】",
+      "course": "本社限定開催｜見て・触れて・話してわかる！体感型会社説明会【２ｈ】",
+      "industries": [
+        "商社（その他製品）",
+        "商社（精密機器）",
+        "福祉サービス",
+        "リース・レンタル",
+        "商社（薬品・化粧品）"
+      ],
+      "locations": [
+        "神奈川県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 7月～2027年2月 月に1～2回開催予定 ・実施日数 1日",
+      "deadline_text": "2026年12月25日",
+      "deadline": "2026-12-25",
+      "transport_type": "limit",
+      "transport_amount": 5000,
+      "transport_available": true,
+      "transport_original": "支給あり 交通費(上限5,000円)",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:48:13+09:00",
+      "last_checked": "2026-12-05T19:48:13+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "recruit2027@ims-inc.co.jp"
+      ],
+      "contact_phones": [
+        "046-220-1188"
+      ],
+      "contact_homepages": [
+        "https://www.ims-inc.co.jp/",
+        "https://ameblo.jp/nakayoshipharm/",
+        "https://www.youtube.com/channel/UCR8KVKBcNLKzXbJrUI2IKKA"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:13+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=236693&optNo=gMWgd",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:261758:course:mnTra",
+      "company": "(株)マジカナファーム",
+      "course": "◇酪農業界がわかる＆特別案内あり◇街での暮らしもわかる仕事体験コース",
+      "industries": [
+        "農林・水産",
+        "食品"
+      ],
+      "locations": [
+        "北海道",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年4月上旬から2027年2月末まで各月に約1回程度 ・実施日数 2～4日 ・詳細 社員寮もあるため、希望によっては5日間以上での開催も可能です。 また、日帰りでの見学も受け付けています。",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 面談の際にご説明させていただきます。 ※場所によっては交通費支給額上限あり",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし マジカナファーム社員寮をご使用いただけます。",
+      "eligibility_text": "特になし 家畜人工授精師職に興味がある方も大歓迎です！",
+      "first_seen": "2026-12-05T19:48:11+09:00",
+      "last_checked": "2026-12-05T19:48:11+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "0155-87-7611"
+      ],
+      "contact_homepages": [
+        "https://www.majikana-farm.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:11+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=261758&optNo=mnTra",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:205284:course:f3SFY",
+      "company": "(株)日本構造橋梁研究所",
+      "course": "橋梁設計を体験しよう！",
+      "industries": [
+        "建設コンサルタント",
+        "専門コンサルティング",
+        "建築設計",
+        "設備工事・設備設計",
+        "空間デザイン"
+      ],
+      "locations": [
+        "東京都",
+        "大阪府"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 6月上旬から2月末まで常時開催（ご希望に合わせて開催いたします） ・実施日数 2～4日 ・詳細 弊社の仕事体験は3日のコースのみとなります。",
+      "deadline_text": "2027年2月1日",
+      "deadline": "2027-02-01",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 日当に含む",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "土木・建設系学部・学科・研究科に所属されている方",
+      "first_seen": "2026-12-05T19:48:08+09:00",
+      "last_checked": "2026-12-05T19:48:08+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "recruit@jbsi.co.jp"
+      ],
+      "contact_phones": [
+        "03-5825-5121"
+      ],
+      "contact_homepages": [
+        "https://www.jbsi.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:08+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=205284&optNo=f3SFY",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:53338:course:RmgXp",
+      "company": "東芝情報システム(株)",
+      "course": "【対面】半導体設計",
+      "industries": [
+        "情報処理",
+        "ソフトウエア",
+        "半導体・電子・電気機器",
+        "受託開発",
+        "その他電子・電気関連"
+      ],
+      "locations": [
+        "神奈川県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 8、9、12月の平日の2～4日間（お盆、正月休み除く） ・実施日数 2～4日",
+      "deadline_text": "2026年11月15日",
+      "deadline": "2026-11-15",
+      "transport_type": "unlimited",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 実費相当額を支給します。",
+      "amount_analysis_status": "unlimited",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 出勤に2時間以上かかる場合は、宿泊先を当社で手配します。",
+      "eligibility_text": "★半導体設計に興味があること",
+      "first_seen": "2026-12-05T19:48:05+09:00",
+      "last_checked": "2026-12-05T19:48:05+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "TJsaiyo@ml.toshiba.co.jp"
+      ],
+      "contact_phones": [
+        "044-200-5298",
+        "044-210-6215"
+      ],
+      "contact_homepages": [
+        "https://www.tjsys.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:05+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=53338&optNo=RmgXp",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:261772:course:Bzbun",
+      "company": "津別町農業協同組合【JAつべつ】",
+      "course": "大自然に囲まれた津別町での1day仕事体験!【宿泊費・交通費支給】",
+      "industries": [
+        "農業協同組合（JA金融機関含む）"
+      ],
+      "locations": [
+        "北海道"
+      ],
+      "event_dates": [
+        "2026-10-06",
+        "2026-12-21",
+        "2027-01-11"
+      ],
+      "schedule_text": "・開催時期 10月6日、9日、13日、16日、20日、27日、30日、12月21日～1月11日に複数日程開催予定 ・実施日数 1日",
+      "deadline_text": "2026年12月30日",
+      "deadline": "2026-12-30",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり ＪＡの規程に基づいた支給とします。 支給上限額/20,000日（道内）",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり ＪＡの規程に基づいた支給とします。 支給上限額/10,000日（道内）",
+      "eligibility_text": "大学院・大学・短大の全学部全学科",
+      "first_seen": "2026-12-05T19:48:02+09:00",
+      "last_checked": "2026-12-05T19:48:02+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "nakanishi@jatsubetsu.or.jp",
+        "tsubetsu-noukyou@jatsubetsu.or.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://www.jatsubetsu.or.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:48:02+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=261772&optNo=Bzbun",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:696:course:K7NVz",
+      "company": "アコム(株)【三菱UFJフィナンシャル・グループ】",
+      "course": "CM制作やお客さま応対を疑似体験！アコムで働く魅力が分かる1Day仕事体験",
+      "industries": [
+        "消費者金融",
+        "クレジット・信販"
+      ],
+      "locations": [
+        "東京都",
+        "大阪府",
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-11-21",
+        "2027-06-10"
+      ],
+      "schedule_text": "・開催時期 6月10日～11月21日 ・実施日数 1日",
+      "deadline_text": "2026年11月30日",
+      "deadline": "2026-11-30",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし 対面開催の場合、一律1,000円支給します。",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "終日参加可能な方",
+      "first_seen": "2026-12-05T19:48:00+09:00",
+      "last_checked": "2026-12-05T19:48:00+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "0120-308-314"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:48:00+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=696&optNo=K7NVz",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:218437:course:QjGZ4",
+      "company": "社会福祉法人神戸あゆみの会",
+      "course": "【障害福祉サービスが分かる！】支援の現場を体験しよう",
+      "industries": [
+        "福祉サービス",
+        "専門コンサルティング",
+        "サービス（その他）"
+      ],
+      "locations": [
+        "兵庫県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年7月下旬～9月下旬（夏休み期間） 2026年12月下旬～2027年2月上旬（冬休み期間） ・実施日数 1日 、 2～4日 ・詳細 希望日を伺った後、日程調整を行います。",
+      "deadline_text": "2027年2月8日",
+      "deadline": "2027-02-08",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 交通費支給（法人規程による）",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "学部・学科は不問です。 障害福祉に関心のあるすべての学生さんが対象です。 ご興味のある方ぜひご参加ください。",
+      "first_seen": "2026-12-05T19:47:57+09:00",
+      "last_checked": "2026-12-05T19:47:57+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "info@kobeayumi.or.jp"
+      ],
+      "contact_phones": [
+        "078-965-2005"
+      ],
+      "contact_homepages": [
+        "http://www.kobeayumi.or.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:57+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=218437&optNo=QjGZ4",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:88874:course:Hf-gB",
+      "company": "森トラスト(株)",
+      "course": "【森トラスト】＜2days＞Winter Program 2026 森トラストのことをよく知ろう！",
+      "industries": [
+        "不動産",
+        "不動産（管理）",
+        "建築設計"
+      ],
+      "locations": [
+        "東京都"
+      ],
+      "event_dates": [
+        "2027-01-13",
+        "2027-01-14",
+        "2027-02-02",
+        "2027-02-03"
+      ],
+      "schedule_text": "・開催時期 1月13日(水)～1月14日(木) 、2月2日(火)～2月3日(水) ・実施日数 2～4日",
+      "deadline_text": "2026年10月15日",
+      "deadline": "2026-10-15",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 首都圏外から対面の日程にお越しの方は一部支給あり",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 首都圏外から対面の日程にお越しの方は一部支給あり",
+      "eligibility_text": "全学年もしくは大学・大学院を卒業・修了で、職歴のない方。",
+      "first_seen": "2026-12-05T19:47:54+09:00",
+      "last_checked": "2026-12-05T19:47:54+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyou@mori-trust.co.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://www.mori-trust.co.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:54+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=88874&optNo=Hf-gB",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:71072:course:-0LpO",
+      "company": "ALSOKグループ [グループ募集]",
+      "course": "【営業体験】営業の扉を開ける、理解と実践の場",
+      "industries": [
+        "セキュリティ",
+        "空港サービス",
+        "ビル施設管理・メンテナンス"
+      ],
+      "locations": [
+        "宮城県",
+        "東京都",
+        "愛知県",
+        "大阪府",
+        "福岡県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 4月～2月にて各月1回以上開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "学部・学科不問です。",
+      "first_seen": "2026-12-05T19:47:51+09:00",
+      "last_checked": "2026-12-05T19:47:51+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "recruit@alsok.co.jp"
+      ],
+      "contact_phones": [
+        "0120-034-314"
+      ],
+      "contact_homepages": [
+        "https://www.alsok.co.jp/",
+        "https://www.alsok.co.jp/saiyo/newgraduate/recruitment/internship/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:51+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=71072&optNo=-0LpO",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:16:course:8SOpQ",
+      "company": "三菱重工業(株)",
+      "course": "【事務系】MHI WINTER WORKSHOP 2026",
+      "industries": [
+        "機械",
+        "輸送用機器（船舶・航空・宇宙関連など）",
+        "プラント・エンジニアリング"
+      ],
+      "locations": [
+        "東京都",
+        "兵庫県",
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-11-25",
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "schedule_text": "・開催時期 11/25-26、12/1-2、12/7-8 ・実施日数 2～4日",
+      "deadline_text": "2026年10月18日",
+      "deadline": "2026-10-18",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 【営業・調達コース】 仕事体感ワーク（事業×職種）、社員との座談会 【財務コース】 会社概要説明、グループワーク、社員座談会、工場見学",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "記載なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:49+09:00",
+      "last_checked": "2026-12-05T19:47:49+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "bunkei-recruit@mhi.com",
+        "finance-recruit@mhi.com"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:47:49+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=16&optNo=8SOpQ",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:53476:course:sYsR6",
+      "company": "一般財団法人関東電気保安協会",
+      "course": "【技術職向け/対面/1day】電気保安体験型プログラム",
+      "industries": [
+        "財団・社団・その他団体",
+        "電力",
+        "ビル施設管理・メンテナンス",
+        "検査・整備・メンテナンス",
+        "サービス（その他）"
+      ],
+      "locations": [
+        "群馬県",
+        "千葉県",
+        "東京都",
+        "神奈川県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 26年7月上旬～9月下旬 毎月2～3回程度開催 ・実施日数 1日",
+      "deadline_text": "2026年12月9日",
+      "deadline": "2026-12-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:46+09:00",
+      "last_checked": "2026-12-05T19:47:46+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "03-6453-8075"
+      ],
+      "contact_homepages": [
+        "https://www.kdh.or.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:46+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=53476&optNo=sYsR6",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:205752:course:zuieh",
+      "company": "原子力エンジニアリング(株)",
+      "course": "【原子力エンジニアリング】オープン・カンパニー！研修体験・現場見学あり！",
+      "industries": [
+        "受託開発",
+        "設備工事・設備設計",
+        "機械設計",
+        "検査・整備・メンテナンス",
+        "ビル施設管理・メンテナンス"
+      ],
+      "locations": [
+        "茨城県",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年6月、7月、8月、9月毎月随時実施予定（開催日は要相談可） ・実施日数 1日 ・詳細 スケジュールについては柔軟に対応します",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 弊社規定に基づき支給します（支給上限あり）",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "技術職希望者（全学部・全学科） ※文理問わず参加可能です",
+      "first_seen": "2026-12-05T19:47:43+09:00",
+      "last_checked": "2026-12-05T19:47:43+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyo@neco-net.co.jp"
+      ],
+      "contact_phones": [
+        "029-287-2828"
+      ],
+      "contact_homepages": [
+        "https://www.neco-net.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:43+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=205752&optNo=zuieh",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:83318:course:UbhoW",
+      "company": "社会福祉法人旭長寿の森",
+      "course": "個別法人説明会｜90分マンツーマンで実施！",
+      "industries": [
+        "福祉サービス",
+        "医療機関"
+      ],
+      "locations": [
+        "大阪府",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年10月～2027年2月で毎月1回以上を予定。 詳細が決まった際に改めてご案内させていただきます。 ・実施日数 1日 ・詳細 ご都合が合わない場合は別途相談も可能です。",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "limit",
+      "transport_amount": 1000,
+      "transport_available": true,
+      "transport_original": "支給あり 1000円まで",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:40+09:00",
+      "last_checked": "2026-12-05T19:47:40+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "06-6926-1122"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:47:40+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=83318&optNo=UbhoW",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:52962:course:EiwW7",
+      "company": "国際自動車グループ【国際自動車(株)[他7社]】 [グループ募集]",
+      "course": "【東京対面】国際自動車（kmグループ）会社見学",
+      "industries": [
+        "陸運（貨物・バス・タクシー）",
+        "サービス（その他）",
+        "旅行・観光",
+        "自動車・自動車部品",
+        "専門店（自動車販売・自動車関連）"
+      ],
+      "locations": [
+        "東京都"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 10月上旬～2月下旬 ※各月1回以上開催 ・実施日数 1日",
+      "deadline_text": "2026年12月31日",
+      "deadline": "2026-12-31",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": false,
+      "transport_original": "交通費欄を特定できませんでした。",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "記載なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:38+09:00",
+      "last_checked": "2026-12-05T19:47:38+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "c-station@km-group.jp"
+      ],
+      "contact_phones": [
+        "03-3586-5934"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:47:38+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=52962&optNo=EiwW7",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:77164:course:bfrx-",
+      "company": "(株)フジキン",
+      "course": "※WEB開催：1Day仕事研究※半導体や水素分野で活躍する流体制御システムメーカー【学科不問】",
+      "industries": [
+        "精密機器",
+        "半導体・電子・電気機器",
+        "機械",
+        "化学",
+        "金属製品"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 11月～1月（月1～3回開催） ・実施日数 1日",
+      "deadline_text": "2027年1月30日",
+      "deadline": "2027-01-30",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "学科不問",
+      "first_seen": "2026-12-05T19:47:35+09:00",
+      "last_checked": "2026-12-05T19:47:35+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "entry-hon@fujikin.co.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "http://www.fujikin.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:35+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=77164&optNo=bfrx-",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:107371:course:napqq",
+      "company": "(株)ウィルグループ【東証プライム上場】",
+      "course": "【早期特典あり】上場企業グループ全体の魅力を仕掛けろ！次世代の採用戦略を創る「戦略人事」体験ワーク",
+      "industries": [
+        "人材派遣・人材紹介",
+        "コンサルティングファーム",
+        "食品",
+        "スポーツ・レジャー用品（メーカー）",
+        "広告"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 長期休暇期間に1回以上開催予定（2026年12月～2027年2月） ・実施日数 5日～2週間未満",
+      "deadline_text": "2027年2月8日",
+      "deadline": "2027-02-08",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年全学部全学科",
+      "first_seen": "2026-12-05T19:47:32+09:00",
+      "last_checked": "2026-12-05T19:47:32+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "will_saiyou@willgroup.co.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:47:32+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=107371&optNo=napqq",
+      "implementation_types": [
+        "インターンシップ"
+      ]
+    },
+    {
+      "id": "corp:95464:course:npenm",
+      "company": "昭和電機産業(株)",
+      "course": "【WEB開催】甲信越トップクラスの電気商社を徹底解剖！街と産業を支える仕事とは？",
+      "industries": [
+        "商社（建材）",
+        "商社（インテリア・住宅関連）",
+        "商社（文具・事務用品・日用品）"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年9月～2027年2月にかけて毎月複数回開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "特になし",
+      "first_seen": "2026-12-05T19:47:29+09:00",
+      "last_checked": "2026-12-05T19:47:29+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "jinji@showa.biz"
+      ],
+      "contact_phones": [
+        "026-243-0146"
+      ],
+      "contact_homepages": [
+        "https://showadenkikk.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:29+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=95464&optNo=npenm",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:95402:course:FAcWz",
+      "company": "住友林業ホームエンジニアリング(株)",
+      "course": "【住友林業グループのバックオフィス業務】業務職専門の1day仕事体験！",
+      "industries": [
+        "住宅",
+        "建設"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2027-01-16",
+        "2027-03-15"
+      ],
+      "schedule_text": "・開催時期 2027年1月16日(土)、3月15日(土) ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "文理不問",
+      "first_seen": "2026-12-05T19:47:26+09:00",
+      "last_checked": "2026-12-05T19:47:26+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "SUZUKI_shuuya@he.sfc.co.jp"
+      ],
+      "contact_phones": [
+        "03-6911-3341"
+      ],
+      "contact_homepages": [
+        "https://www.sumirin-he.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:26+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=95402&optNo=FAcWz",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:93230:course:hUscm",
+      "company": "近鉄ファシリティーズ(株)【近鉄グループ】",
+      "course": "【理系限定】大型複合商業ビルのインフラを守る技術力を体感！設備管理体験（交通費・昼食・参加特典有）",
+      "industries": [
+        "ビル施設管理・メンテナンス",
+        "不動産（管理）",
+        "設備工事・設備設計",
+        "検査・整備・メンテナンス",
+        "建築設計"
+      ],
+      "locations": [
+        "大阪府"
+      ],
+      "event_dates": [
+        "2026-12-19"
+      ],
+      "schedule_text": "・開催時期 2026年12月19日 ・実施日数 1日",
+      "deadline_text": "2026年12月6日",
+      "deadline": "2026-12-06",
+      "transport_type": "fixed",
+      "transport_amount": 1000,
+      "transport_available": true,
+      "transport_original": "支給あり 交通費一律支給（1,000円）",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "理系学部限定",
+      "first_seen": "2026-12-05T19:47:24+09:00",
+      "last_checked": "2026-12-05T19:47:24+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyou_kfs@kintetsu-fs.co.jp"
+      ],
+      "contact_phones": [
+        "06-6211-2091"
+      ],
+      "contact_homepages": [
+        "https://www.kintetsu-fs.co.jp/",
+        "https://www.youtube.com/watch?v=cfUF5TkSF7Q"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:24+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=93230&optNo=hUscm",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:93230:course:N14xX",
+      "company": "近鉄ファシリティーズ(株)【近鉄グループ】",
+      "course": "【文理不問】テーマパーク設備管理体験！当社管理「志摩スペイン村」の舞台裏へ。（交通費・昼食有）",
+      "industries": [
+        "ビル施設管理・メンテナンス",
+        "不動産（管理）",
+        "設備工事・設備設計",
+        "検査・整備・メンテナンス",
+        "建築設計"
+      ],
+      "locations": [
+        "三重県",
+        "WEB"
+      ],
+      "event_dates": [
+        "2027-02-25",
+        "2027-02-26"
+      ],
+      "schedule_text": "・開催時期 2027年2月25日～2月26日に開催 ・実施日数 2～4日 ・詳細 1日目はWEB、2日目は対面で実施いたします。",
+      "deadline_text": "2027年1月31日",
+      "deadline": "2027-01-31",
+      "transport_type": "limit",
+      "transport_amount": 10000,
+      "transport_available": true,
+      "transport_original": "支給あり ★交通費の支給については、以下の対応とさせていただきます。 三重県内在住者：支給上限 5,000円 三重県外在住者：支給上限 10,000円 ※参加確定後の事前アンケートにて、交通経路の確認をさせていただきます。 ※交通費は2日目に現地にてお渡しします。",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "設備管理の仕事に興味がある方のご応募をお待ちしております！ その他、条件はございません！文理不問で学部学科問わず大歓迎です！ 理系学生の方はもちろん、電気や機械などの専門知識がない方でも、安心してご参加ください。",
+      "first_seen": "2026-12-05T19:47:21+09:00",
+      "last_checked": "2026-12-05T19:47:21+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyou_kfs@kintetsu-fs.co.jp"
+      ],
+      "contact_phones": [
+        "06-6211-2091"
+      ],
+      "contact_homepages": [
+        "https://www.kintetsu-fs.co.jp/",
+        "https://www.youtube.com/watch?v=cfUF5TkSF7Q"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:21+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=93230&optNo=N14xX",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:91331:course:wt13V",
+      "company": "岡野薬品(株)",
+      "course": "【WEB/15分でわかる！】★タイパ重視の方へ★医薬品総合商社の社内見学&先輩紹介&業界研究",
+      "industries": [
+        "商社（薬品・化粧品）",
+        "商社（医療機器）",
+        "専門コンサルティング",
+        "医療用機器・医療関連",
+        "商社（食品・農林・水産）"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 10月上旬～2月下旬 | 毎月1回以上開催 | 長期休暇中開催あり ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:18+09:00",
+      "last_checked": "2026-12-05T19:47:18+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "mhirahama@okanoyakuhin.co.jp"
+      ],
+      "contact_phones": [
+        "0263-33-3330"
+      ],
+      "contact_homepages": [
+        "https://www.okanoyakuhin.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:18+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=91331&optNo=wt13V",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:91331:course:jbSP2",
+      "company": "岡野薬品(株)",
+      "course": "【対面/文理不問】営業力より、人間力。信頼で選ばれるルート営業を知る3時間プログラム",
+      "industries": [
+        "商社（薬品・化粧品）",
+        "商社（医療機器）",
+        "専門コンサルティング",
+        "医療用機器・医療関連",
+        "商社（食品・農林・水産）"
+      ],
+      "locations": [
+        "長野県"
+      ],
+      "event_dates": [
+        "2026-10-01",
+        "2027-02-28"
+      ],
+      "schedule_text": "・開催時期 10月1日～2月28日より定期開催 | 各月1回開催 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "特になし",
+      "first_seen": "2026-12-05T19:47:15+09:00",
+      "last_checked": "2026-12-05T19:47:15+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "0263-33-3330"
+      ],
+      "contact_homepages": [
+        "https://www.okanoyakuhin.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:15+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=91331&optNo=jbSP2",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:91331:course:UiW-B",
+      "company": "岡野薬品(株)",
+      "course": "★仕事体験参加者限定★【対面】リアル目線で深掘り1on1自己理解",
+      "industries": [
+        "商社（薬品・化粧品）",
+        "商社（医療機器）",
+        "専門コンサルティング",
+        "医療用機器・医療関連",
+        "商社（食品・農林・水産）"
+      ],
+      "locations": [
+        "長野県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 8月上旬～2026年2月下旬 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "仕事体験コース「【対面/文理不問】医療現場を救う一手を届ける！MS職の世界に飛び込む3時間プログラム」に参加いただいた方に、ご案内させていただきます。",
+      "first_seen": "2026-12-05T19:47:13+09:00",
+      "last_checked": "2026-12-05T19:47:13+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "mhirahama@okanoyakuhin.co.jp"
+      ],
+      "contact_phones": [
+        "0263-33-3330"
+      ],
+      "contact_homepages": [
+        "http://www.okanoyakuhin.co.jp/",
+        "https://www.okanoyakuhin.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:13+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=91331&optNo=UiW-B",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:91331:course:48ZEd",
+      "company": "岡野薬品(株)",
+      "course": "【WEB/120分】営業は話し上手だけの仕事じゃない！？自分らしい営業スタイル発見ワークショップ",
+      "industries": [
+        "商社（薬品・化粧品）",
+        "商社（医療機器）",
+        "専門コンサルティング",
+        "医療用機器・医療関連",
+        "商社（食品・農林・水産）"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-10-06",
+        "2027-02-28"
+      ],
+      "schedule_text": "・開催時期 10月6日～2月28日より定期開催 各月1回開催 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": false,
+      "transport_original": "交通費欄を特定できませんでした。",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "記載なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:10+09:00",
+      "last_checked": "2026-12-05T19:47:10+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "mhirahama@okanoyakuhin.co.jp"
+      ],
+      "contact_phones": [
+        "0263-33-3330"
+      ],
+      "contact_homepages": [
+        "http://www.okanoyakuhin.co.jp/",
+        "https://www.okanoyakuhin.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:10+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=91331&optNo=48ZEd",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:86283:course:dwu9l",
+      "company": "アライドテレシスホールディングス(株) [グループ募集]",
+      "course": "[Linux操作経験者向け]サイバー攻撃実践1日体験【対面／セキュリティプラットフォームエンジニア】",
+      "industries": [
+        "コンピュータ・通信機器",
+        "ソフトウエア",
+        "インターネット関連"
+      ],
+      "locations": [
+        "東京都"
+      ],
+      "event_dates": [
+        "2027-01-15",
+        "2027-02-19"
+      ],
+      "schedule_text": "・開催時期 1月15日、2月19日 ・実施日数 1日",
+      "deadline_text": "2026年12月27日",
+      "deadline": "2026-12-27",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり ※長距離移動分（新幹線・特急・飛行機など）の往復交通費を支給します。 ※JR在来線・地下鉄・私鉄などはご自身負担となります。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "【サイバーセキュリティ・情報通信・ＩＴにご興味のある方】 ・大学・高専に在籍中の「Linuxの操作経験をお持ちの理系」の方 ※あると良い知識：UNIXコマンド",
+      "first_seen": "2026-12-05T19:47:07+09:00",
+      "last_checked": "2026-12-05T19:47:07+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "shinsotu@allied-telesis.co.jp"
+      ],
+      "contact_phones": [
+        "03-5734-6002"
+      ],
+      "contact_homepages": [
+        "http://www.allied-telesis.co.jp/company/profile/map/map/honsya.html",
+        "https://www.at-global.com/",
+        "https://www.allied-telesis.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:07+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=86283&optNo=dwu9l",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:83968:course:pKHEV",
+      "company": "(株)テクノクリエイティブ【東証TOKYO PRO Market上場】",
+      "course": "【WEB】「テクノクリエイティブってどんな会社？」～現場社員と一緒に未来のモノづくりをのぞいてみよう～",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "半導体・電子・電気機器",
+        "精密機器",
+        "受託開発"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-07-06",
+        "2027-07-06",
+        "2027-07-24"
+      ],
+      "schedule_text": "・開催時期 2026年7月6日、7月24日、8月以降も定期開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:47:04+09:00",
+      "last_checked": "2026-12-05T19:47:04+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "techno-creative@saiyo-g.net"
+      ],
+      "contact_phones": [
+        "050-8886-1200"
+      ],
+      "contact_homepages": [
+        "https://www.techno-creative.co.jp/",
+        "https://www.youtube.com/watch?v=Ouwo4SltmFg"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:04+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=83968&optNo=pKHEV",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:83968:course:QXR8z",
+      "company": "(株)テクノクリエイティブ【東証TOKYO PRO Market上場】",
+      "course": "【対面開催】1dayエンジニア体験コース（経験・未経験大歓迎！）",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "半導体・電子・電気機器",
+        "精密機器",
+        "受託開発"
+      ],
+      "locations": [
+        "大分県"
+      ],
+      "event_dates": [
+        "2026-08-26"
+      ],
+      "schedule_text": "・開催時期 8月26日 ・実施日数 1日 ・詳細 IT業界に興味がある方、エンジニアの仕事を知りたい方におすすめです！ 少人数開催のため、ご予約はお早めに！",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年の方",
+      "first_seen": "2026-12-05T19:47:02+09:00",
+      "last_checked": "2026-12-05T19:47:02+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "techno-creative@saiyo-g.net"
+      ],
+      "contact_phones": [
+        "050-8886-1200",
+        "070-2812-0123"
+      ],
+      "contact_homepages": [
+        "https://www.techno-creative.co.jp/",
+        "https://www.youtube.com/watch?v=Ouwo4SltmFg"
+      ],
+      "contact_checked_at": "2026-12-05T19:47:02+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=83968&optNo=QXR8z",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:83968:course:PaJ4t",
+      "company": "(株)テクノクリエイティブ【東証TOKYO PRO Market上場】",
+      "course": "【対面開催】3daysエンジニア体験コース（経験・未経験大歓迎！）",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "半導体・電子・電気機器",
+        "精密機器",
+        "受託開発"
+      ],
+      "locations": [
+        "東京都",
+        "愛知県",
+        "大阪府",
+        "大分県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年8月上旬～2027年2月下旬の間で毎月1回開催予定 ・実施日数 2～4日 ・詳細 IT業界に興味がある方、エンジニアの仕事を知りたい方におすすめです！ 少人数開催のため、ご予約はお早めに！",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年の方",
+      "first_seen": "2026-12-05T19:46:59+09:00",
+      "last_checked": "2026-12-05T19:46:59+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "techno-creative@saiyo-g.net"
+      ],
+      "contact_phones": [
+        "050-8886-1200"
+      ],
+      "contact_homepages": [
+        "https://www.techno-creative.co.jp/",
+        "https://www.youtube.com/watch?v=Ouwo4SltmFg"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:59+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=83968&optNo=PaJ4t",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:83968:course:HTQHV",
+      "company": "(株)テクノクリエイティブ【東証TOKYO PRO Market上場】",
+      "course": "【WEB】IT業界まるわかり！会社研究セミナー",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "半導体・電子・電気機器",
+        "精密機器",
+        "受託開発"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-09-11",
+        "2026-09-17",
+        "2026-09-25"
+      ],
+      "schedule_text": "・開催時期 2026年9月11日、9月17日、9月25日、10月以降も定期開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年の方",
+      "first_seen": "2026-12-05T19:46:56+09:00",
+      "last_checked": "2026-12-05T19:46:56+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "techno-creative@saiyo-g.net"
+      ],
+      "contact_phones": [
+        "050-8886-1200"
+      ],
+      "contact_homepages": [
+        "https://www.techno-creative.co.jp/",
+        "https://www.youtube.com/watch?v=Ouwo4SltmFg"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:56+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=83968&optNo=HTQHV",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:76535:course:sTZEI",
+      "company": "東京鉄鋼(株)【東証プライム上場】",
+      "course": "【理系学生系限定】開発職を2days仕事体験！鉄で建設業界の未来を切り拓く",
+      "industries": [
+        "鉄鋼",
+        "金属製品",
+        "建材・エクステリア",
+        "建設コンサルタント",
+        "環境・リサイクル"
+      ],
+      "locations": [
+        "栃木県",
+        "WEB"
+      ],
+      "event_dates": [
+        "2027-02-09"
+      ],
+      "schedule_text": "・開催時期 1日目は2026年12月上旬～2027年2月上旬、2日目は2027年2月9日（火）限定での開催となっております。 ・実施日数 2～4日 ・詳細 2025年12月上旬～2月上旬 1日目のオンライン説明会に参加した方にのみ、2日目の予約フォームを送付いたします。 〈2日目実地プログラムの開催日〉 ・2月9日（火） ※開発職は1日限定での開催となっております。",
+      "deadline_text": "2027年2月2日",
+      "deadline": "2027-02-02",
+      "transport_type": "limit",
+      "transport_amount": 100000,
+      "transport_available": true,
+      "transport_original": "支給あり 上限100,000円（遠方の方は宿泊費込み）。",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 遠方の方のみ。宿泊施設はこちらにて手配いたします。",
+      "eligibility_text": "理系学生限定",
+      "first_seen": "2026-12-05T19:46:53+09:00",
+      "last_checked": "2026-12-05T19:46:53+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "jinji@tokyotekko.co.jp"
+      ],
+      "contact_phones": [
+        "03-5276-9703"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:46:53+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=76535&optNo=sTZEI",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:74089:course:sRIlW",
+      "company": "日鉄ソリューションズサービスアンドテクノロジー(株)",
+      "course": "（Web／文理不問）会社説明会＋座談会(2時間コース)",
+      "industries": [
+        "情報処理",
+        "ソフトウエア",
+        "インターネット関連",
+        "専門コンサルティング"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-11-13",
+        "2026-11-19",
+        "2026-11-27",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-01-13",
+        "2027-01-21",
+        "2027-01-26"
+      ],
+      "schedule_text": "・開催時期 11月13日、11月19日、11月27日、12月2日、12月8日、12月14日、12月23日、1月13日、1月21日、1月26日 ・実施日数 1日 ・詳細 ※2時間の会社説明＋社員との座談会コースになります",
+      "deadline_text": "2027年1月21日",
+      "deadline": "2027-01-21",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "IT業界・SEに興味がある大学院、大学もしくは高専の方 ※文理不問",
+      "first_seen": "2026-12-05T19:46:51+09:00",
+      "last_checked": "2026-12-05T19:46:51+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "iii-saiyo_gakusei@jp.nssol.nipponsteel.com"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://www.nssol.nipponsteel.com/nsslc/index.php"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:51+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=74089&optNo=sRIlW",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:74089:course:Nklw-",
+      "company": "日鉄ソリューションズサービスアンドテクノロジー(株)",
+      "course": "（Web／文理不問）SE運用職の仕事体験（半日コース)",
+      "industries": [
+        "情報処理",
+        "ソフトウエア",
+        "インターネット関連",
+        "専門コンサルティング"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-11-10",
+        "2026-11-25",
+        "2026-12-11",
+        "2026-12-22",
+        "2027-01-15",
+        "2027-01-27"
+      ],
+      "schedule_text": "・開催時期 11月10日、11月25日、12月11日、12月22日、1月15日、1月27日 ・実施日数 1日 ・詳細 2026年11月上旬～2027年1月まで 月に1-2回実施",
+      "deadline_text": "2027年1月21日",
+      "deadline": "2027-01-21",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし オンラインでの開催のため、交通費などの支給はございません。",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし オンラインでの開催のため、宿泊費などの支給はございません。",
+      "eligibility_text": "IT業界・SEに興味がある方、大学院、大学もしくは高専の方 ※情報系の知識が無くてもご参加頂けます",
+      "first_seen": "2026-12-05T19:46:48+09:00",
+      "last_checked": "2026-12-05T19:46:48+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "iii-saiyo_gakusei@jp.nssol.nipponsteel.com"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://www.nssol.nipponsteel.com/nsslc/index.php"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:48+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=74089&optNo=Nklw-",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:65894:course:eKVuU",
+      "company": "越智産業(株)",
+      "course": "住まいづくりを支える専門商社のお仕事とは？ 西日本トップシェアの越智産業(株)",
+      "industries": [
+        "商社（インテリア・住宅関連）",
+        "商社（建材）"
+      ],
+      "locations": [
+        "福岡県",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 随時開催 ・実施日数 1日",
+      "deadline_text": "2026年12月31日",
+      "deadline": "2026-12-31",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学部・全学科 （建築に関係ない学部の方でも大歓迎です！）",
+      "first_seen": "2026-12-05T19:46:45+09:00",
+      "last_checked": "2026-12-05T19:46:45+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "w-esaki@ochisangyo.co.jp"
+      ],
+      "contact_phones": [
+        "092-235-0609"
+      ],
+      "contact_homepages": [
+        "https://www.ochisangyo.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:45+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=65894&optNo=eKVuU",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:65659:course:PBzn6",
+      "company": "樫山工業(株)",
+      "course": "【積極開催中！】～WEBでさくっと30分 会社説明会＆Q&Aコーナー～",
+      "industries": [
+        "機械",
+        "精密機器",
+        "重電・産業用電気機器",
+        "機械設計",
+        "半導体・電子・電気機器"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-10-29",
+        "2026-11-25",
+        "2026-12-23",
+        "2027-01-08",
+        "2027-01-27"
+      ],
+      "schedule_text": "・開催時期 10月29日、11月25日、12月23日、1月8日、1月27日 ・実施日数 1日 ・詳細 30分完結型のオープン・カンパニーです！",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "大学院・大学・高専に在学中の方",
+      "first_seen": "2026-12-05T19:46:42+09:00",
+      "last_checked": "2026-12-05T19:46:42+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "r-miyazawa@kashiyama.co.jp"
+      ],
+      "contact_phones": [
+        "0267-67-3311"
+      ],
+      "contact_homepages": [
+        "https://www.kashiyama.com/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:42+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=65659&optNo=PBzn6",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:61552:course:5uEUV",
+      "company": "生活協同組合ユーコープ",
+      "course": "どんなチラシなら選ばれる？“食品チラシづくり”で学ぶ1dayお仕事体験",
+      "industries": [
+        "生活協同組合",
+        "スーパーマーケット"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年7月～2027年2月毎月2回程度開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "学部・学科は問いません。 少しでも興味のある方なら大歓迎！ どのように今後の活動をはじめようか、、、と迷っている方もぜひご参加ください！",
+      "first_seen": "2026-12-05T19:46:39+09:00",
+      "last_checked": "2026-12-05T19:46:39+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "ucoop-saiyo@ucoop.or.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "http://www.ucoop.or.jp/",
+        "http://www.ouchi.coop/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:39+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=61552&optNo=5uEUV",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:54394:course:KU8MD",
+      "company": "ロジスティードソリューションズ(株)【ロジスティードグループ】",
+      "course": "東京開催「システムエンジニアに求められる力を身に付ける」１Dayプログラム",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "専門コンサルティング",
+        "通信・インフラ",
+        "物流・倉庫"
+      ],
+      "locations": [
+        "東京都"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 11～2月のうち、月1回以上開催予定 ・実施日数 1日 ・詳細 こちらは当社開催の1dayイベントの参加申し込みフォームとなります。 プログラム内容をご確認の上、お申込みください。",
+      "deadline_text": "2026年12月10日",
+      "deadline": "2026-12-10",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 参加後日に口座振込として支給（上限額あり） ※東日本居住者-東京開催、西日本居住者-大阪開催の参加を原則として、遠方や中立地点からの参加者などは都度参加場所・日程を相談させて頂く場合がございます。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年（既卒・留学生大歓迎）",
+      "first_seen": "2026-12-05T19:46:37+09:00",
+      "last_checked": "2026-12-05T19:46:37+09:00",
+      "is_new": true,
+      "status": "closed",
+      "closed_at": "2026-12-05T19:46:37+09:00",
+      "contact_emails": [
+        "lds-recruit@logisteed.com"
+      ],
+      "contact_phones": [
+        "0077-78-1912"
+      ],
+      "contact_homepages": [
+        "https://sol.logisteed.com/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:37+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=54394&optNo=KU8MD",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:54394:course:GAC71",
+      "company": "ロジスティードソリューションズ(株)【ロジスティードグループ】",
+      "course": "大阪開催「システムエンジニアに求められる力を身に付ける」１Dayプログラム",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "専門コンサルティング",
+        "通信・インフラ",
+        "物流・倉庫"
+      ],
+      "locations": [
+        "大阪府"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 11～2月のうち、月1回以上開催予定 ・実施日数 1日 ・詳細 こちらは当社開催の1dayイベントの参加申し込みフォームとなります。 プログラム内容をご確認の上、お申込みください。",
+      "deadline_text": "2026年12月10日",
+      "deadline": "2026-12-10",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 参加後日に口座振込として支給（上限額あり） ※東日本居住者-東京開催、西日本居住者-大阪開催の参加を原則として、遠方や中立地点からの参加者などは都度参加場所・日程を相談させて頂く場合がございます。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年（既卒・留学生大歓迎）",
+      "first_seen": "2026-12-05T19:46:34+09:00",
+      "last_checked": "2026-12-05T19:46:34+09:00",
+      "is_new": true,
+      "status": "closed",
+      "closed_at": "2026-12-05T19:46:34+09:00",
+      "contact_emails": [
+        "lds-recruit@logisteed.com"
+      ],
+      "contact_phones": [
+        "0077-78-1912"
+      ],
+      "contact_homepages": [
+        "https://sol.logisteed.com/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:34+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=54394&optNo=GAC71",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:52667:course:cTCGX",
+      "company": "(株)日立ケーイーシステムズ【日立グループ】",
+      "course": "1day仕事理解コース（文理合同）",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "インターネット関連",
+        "通信・インフラ",
+        "コンピュータ・通信機器"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 ６月初旬～８月中旬、９月中旬 ※詳細はセミナー画面をご覧ください ・実施日数 1日",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "4年制大学・大学院・高専の方",
+      "first_seen": "2026-12-05T19:46:31+09:00",
+      "last_checked": "2026-12-05T19:46:31+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "ke-recruit@hke.jp"
+      ],
+      "contact_phones": [
+        "047-477-3111"
+      ],
+      "contact_homepages": [
+        "http://www.hke.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:31+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=52667&optNo=cTCGX",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:50583:course:1dtc7",
+      "company": "(株)バイタルネット",
+      "course": "遠方からでも気軽に参加できるWeb型オープン・カンパニー",
+      "industries": [
+        "商社（薬品・化粧品）",
+        "商社（精密機器）",
+        "食品",
+        "専門コンサルティング"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-12-18",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "schedule_text": "・開催時期 冬のオープン・カンパニーは、12月18日(金)、1月15日(金)、1月22日(金)の計3回実施。 ・実施日数 1日 ・詳細 Webで実施いたします。Web情報は開催日近日にマイナビから連絡します。開催時間は約3時間です。",
+      "deadline_text": "2027年2月10日",
+      "deadline": "2027-02-10",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "学部・学科は一切不問！興味のある方ぜひご応募ください！",
+      "first_seen": "2026-12-05T19:46:28+09:00",
+      "last_checked": "2026-12-05T19:46:28+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "atsuko_hongou01@vitalnet.co.jp"
+      ],
+      "contact_phones": [],
+      "contact_homepages": [
+        "https://www.vitalnet.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:28+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=50583&optNo=1dtc7",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:278696:course:9vWml",
+      "company": "(株)LOIVE【東証グロース市場上場】",
+      "course": "【1day】フィットネスを通して自分を愛する場所を提供！ホットヨガスタジオ「loIve」のレッスン体験",
+      "industries": [
+        "フィットネスクラブ",
+        "エステティック・美容・理容",
+        "教育",
+        "専門コンサルティング",
+        "冠婚葬祭"
+      ],
+      "locations": [
+        "東京都",
+        "大阪府"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年10月～2027年2月中旬※各月開催予定 ・実施日数 1日",
+      "deadline_text": "2026年12月9日",
+      "deadline": "2026-12-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "ピラティス・ヨガの知識や経験は不要！ どなたでもご参加いただけます！",
+      "first_seen": "2026-12-05T19:46:26+09:00",
+      "last_checked": "2026-12-05T19:46:26+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "03-6868-0803"
+      ],
+      "contact_homepages": [
+        "http://loive.co.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:26+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=278696&optNo=9vWml",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:278696:course:04hb-",
+      "company": "(株)LOIVE【東証グロース市場上場】",
+      "course": "【1day】フィットネスを通して自分を愛する場所を提供！ピラティススタジオ「pilates K」のレッスン体験",
+      "industries": [
+        "フィットネスクラブ",
+        "エステティック・美容・理容",
+        "教育",
+        "専門コンサルティング",
+        "冠婚葬祭"
+      ],
+      "locations": [
+        "東京都",
+        "大阪府"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年11月～2027年2月中旬※各月開催予定 ・実施日数 1日",
+      "deadline_text": "2026年12月9日",
+      "deadline": "2026-12-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "ピラティス・ヨガの知識や経験は不要！ どなたでもご参加いただけます！",
+      "first_seen": "2026-12-05T19:46:23+09:00",
+      "last_checked": "2026-12-05T19:46:23+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "03-6868-0803"
+      ],
+      "contact_homepages": [
+        "http://loive.co.jp"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:23+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=278696&optNo=04hb-",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:275302:course:GxEu-",
+      "company": "安田(株)",
+      "course": "【WEB開催】販売&顧客フォローの寄り添った営業/日本の生活インフラを支える会社",
+      "industries": [
+        "商社（その他製品）",
+        "建設",
+        "設備工事・設備設計",
+        "商社（化学・石油・ガス・電気）",
+        "商社（機械・プラント・環境）"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-09-24",
+        "2027-01-31"
+      ],
+      "schedule_text": "・開催時期 9月24日～1月31日 ・実施日数 1日 ・詳細 1時間での開催",
+      "deadline_text": "2027年1月31日",
+      "deadline": "2027-01-31",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "記載なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:46:20+09:00",
+      "last_checked": "2026-12-05T19:46:20+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "080-1426-2670"
+      ],
+      "contact_homepages": [
+        "http://www.yasuda-kk.co.jp/recruit/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:20+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=275302&optNo=GxEu-",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:243953:course:mDJxB",
+      "company": "(株)秋山工務店",
+      "course": "【WEB開催／30分開催】文理不問！建設業界/秋山工務店の事がわかる業界研究セミナー＆仕事体験説明会！",
+      "industries": [
+        "建設",
+        "設備工事・設備設計",
+        "建築設計"
+      ],
+      "locations": [
+        "茨城県",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年6月～2027年2月末、各月１回以上の開催 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "記載なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:46:17+09:00",
+      "last_checked": "2026-12-05T19:46:17+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "0294-34-2233"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-05T19:46:17+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=243953&optNo=mDJxB",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:232099:course:xtB4t",
+      "company": "社会福祉法人ももぞの学園",
+      "course": "【5daysインターンシップ】5日間で深める、私が目指したい福祉のカタチ！",
+      "industries": [
+        "福祉サービス",
+        "芸術関連",
+        "財団・社団・その他団体",
+        "教育",
+        "サービス（その他）"
+      ],
+      "locations": [
+        "岡山県"
+      ],
+      "event_dates": [
+        "2026-12-24",
+        "2027-01-05"
+      ],
+      "schedule_text": "・開催時期 12月24日、26日、28日、1月5日、6日 ・実施日数 5日～2週間未満",
+      "deadline_text": "2026年12月16日",
+      "deadline": "2026-12-16",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "福祉に興味のある学生（大学院生、大学生、短大生、専門学生）",
+      "first_seen": "2026-12-05T19:46:14+09:00",
+      "last_checked": "2026-12-05T19:46:14+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "recruit@momozonogakuen.jp"
+      ],
+      "contact_phones": [
+        "086-299-0618",
+        "086-299-0621"
+      ],
+      "contact_homepages": [
+        "https://momozonogakuen.jp/",
+        "https://www.instagram.com/momozono_1968/?hl=ja"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:14+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=232099&optNo=xtB4t",
+      "implementation_types": [
+        "インターンシップ"
+      ]
+    },
+    {
+      "id": "corp:202240:course:yQ2El",
+      "company": "住協建設(株)【住協グループ】",
+      "course": "4職種説明会：施工管理（木造・リフォーム・土木）、設計",
+      "industries": [
+        "建設",
+        "住宅",
+        "住宅（リフォーム）",
+        "空間デザイン",
+        "不動産"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2027-02-04"
+      ],
+      "schedule_text": "・開催時期 2026年12月～2027年2月 4回程度（週1回） ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "建築系学科在籍の方",
+      "first_seen": "2026-12-05T19:46:11+09:00",
+      "last_checked": "2026-12-05T19:46:11+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "j-saiyo@jyukyo.com"
+      ],
+      "contact_phones": [
+        "04-2940-8600"
+      ],
+      "contact_homepages": [
+        "https://www.jyukyo-cnst.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:11+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=202240&optNo=yQ2El",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:202240:course:PqS0H",
+      "company": "住協建設(株)【住協グループ】",
+      "course": "【タイパ重視！！】施工管理（土木・木造・リフォーム）と設計の仕事を知ろう！【WEB開催】",
+      "industries": [
+        "建設",
+        "住宅",
+        "住宅（リフォーム）",
+        "空間デザイン",
+        "不動産"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2026年11月～2027年2月 月2～3階程度開催 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-12-05T19:46:08+09:00",
+      "last_checked": "2026-12-05T19:46:08+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "j-saiyo@jyukyo.com"
+      ],
+      "contact_phones": [
+        "04-2940-8600"
+      ],
+      "contact_homepages": [
+        "https://www.jyukyo-cnst.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:08+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=202240&optNo=PqS0H",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ]
+    },
+    {
+      "id": "corp:112370:course:XwDK-",
+      "company": "日本テラデータ(株)",
+      "course": "AIとデータで、ビジネスの未来を読み解く仕事体験",
+      "industries": [
+        "情報処理",
+        "専門コンサルティング",
+        "シンクタンク・マーケティング・調査",
+        "ソフトウエア"
+      ],
+      "locations": [
+        "WEB"
+      ],
+      "event_dates": [
+        "2027-01-21",
+        "2027-01-28",
+        "2027-02-04",
+        "2027-02-18"
+      ],
+      "schedule_text": "・開催時期 1月21日、1月28日、2月4日、2月18日 ・実施日数 1日 ・詳細 9:30-12:30 を予定しております。",
+      "deadline_text": "2027年2月17日",
+      "deadline": "2027-02-17",
+      "transport_type": "none",
+      "transport_amount": 0,
+      "transport_available": false,
+      "transport_original": "支給なし",
+      "amount_analysis_status": "no_transport",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "大学、大学院、高専の全学科・全学部対象の方",
+      "first_seen": "2026-12-05T19:46:06+09:00",
+      "last_checked": "2026-12-05T19:46:06+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "New.Grads@teradata.com",
+        "New.grads@Teradata.com"
+      ],
+      "contact_phones": [
+        "070-1074-7440"
+      ],
+      "contact_homepages": [
+        "http://www.teradata.jp/",
+        "https://www.facebook.com/TeradataJapan"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:06+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112370&optNo=XwDK-",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:102066:course:RXWzV",
+      "company": "(株)Niterra Materials【Niterraグループ】",
+      "course": "A．生産設備とプロセス開発の業務体験（横浜開催）2月10日（水）",
+      "industries": [
+        "非鉄金属",
+        "金属製品",
+        "その他メーカー",
+        "ガラス・セラミックス"
+      ],
+      "locations": [
+        "神奈川県"
+      ],
+      "event_dates": [
+        "2027-02-10"
+      ],
+      "schedule_text": "・開催時期 2月10日 ・実施日数 1日",
+      "deadline_text": "2027年1月8日",
+      "deadline": "2027-01-08",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 当社規定の県別旅費を支給します。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 来社に２時間以上かかる場合は、当社負担でホテルを予約します。",
+      "eligibility_text": "以下のいずれかに興味がある方を募集します。 ・化学・物理分析、現象解明に興味のある方 ・メカや電気設計に興味のある方",
+      "first_seen": "2026-12-05T19:46:03+09:00",
+      "last_checked": "2026-12-05T19:46:03+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "ml.nm-soumukinrou.jp@niterragroup.com"
+      ],
+      "contact_phones": [
+        "097-524-6750"
+      ],
+      "contact_homepages": [
+        "https://www.niterramaterials.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:03+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=102066&optNo=RXWzV",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:102066:course:F9sMH",
+      "company": "(株)Niterra Materials【Niterraグループ】",
+      "course": "C．製造業の社内IT部門体験（横浜開催）２月１７日（水）",
+      "industries": [
+        "非鉄金属",
+        "金属製品",
+        "その他メーカー",
+        "ガラス・セラミックス"
+      ],
+      "locations": [
+        "神奈川県"
+      ],
+      "event_dates": [
+        "2027-02-17"
+      ],
+      "schedule_text": "・開催時期 2月17日 ・実施日数 1日",
+      "deadline_text": "2027年1月8日",
+      "deadline": "2027-01-08",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 当社規定の県別旅費を支給します。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 来社に２時間以上かかる場合は、当社負担でホテルを予約します。",
+      "eligibility_text": "学部、学科など特に制限なし。 パソコン（Windows、GoogleWorkSpace、Excel、PowerPointなど）を支障なく使えれば効率が良いですが、何度か使ったことがあるレベルでもOKです。",
+      "first_seen": "2026-12-05T19:46:00+09:00",
+      "last_checked": "2026-12-05T19:46:00+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "ml.nm-soumukinrou.jp@niterragroup.com"
+      ],
+      "contact_phones": [
+        "097-524-6750"
+      ],
+      "contact_homepages": [
+        "https://www.niterramaterials.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:46:00+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=102066&optNo=F9sMH",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
+    {
+      "id": "corp:102066:course:2JJWU",
+      "company": "(株)Niterra Materials【Niterraグループ】",
+      "course": "B．製造業の社内IT部門体験（横浜開催）2月10日（水）",
+      "industries": [
+        "非鉄金属",
+        "金属製品",
+        "その他メーカー",
+        "ガラス・セラミックス"
+      ],
+      "locations": [
+        "神奈川県"
+      ],
+      "event_dates": [
+        "2027-02-10"
+      ],
+      "schedule_text": "・開催時期 2月10日 ・実施日数 1日",
+      "deadline_text": "2027年1月8日",
+      "deadline": "2027-01-08",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 当社規定の県別旅費を支給します。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 来社に２時間以上かかる場合は、当社負担でホテルを予約します。",
+      "eligibility_text": "学部、学科など特に制限なし。 パソコン（Windows、GoogleWorkSpace、Excel、PowerPointなど）を支障なく使えれば効率が良いですが、何度か使ったことがあるレベルでもOKです。",
+      "first_seen": "2026-12-05T19:45:57+09:00",
+      "last_checked": "2026-12-05T19:45:57+09:00",
+      "is_new": true,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "ml.nm-soumukinrou.jp@niterragroup.com"
+      ],
+      "contact_phones": [
+        "097-524-6750"
+      ],
+      "contact_homepages": [
+        "https://www.niterramaterials.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-05T19:45:57+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=102066&optNo=2JJWU",
+      "implementation_types": [
+        "仕事体験"
+      ]
+    },
     {
       "id": "corp:268979:course:WWXyq",
       "company": "(株)ワードシステム",
@@ -69433,52 +72225,6 @@
       ]
     },
     {
-      "id": "corp:107697:course:-6lR3",
-      "company": "中電環境テクノス(株)【中国電力グループ】",
-      "course": "１Ｄａｙ仕事体験／技術職対象【理系】",
-      "industries": [
-        "環境・リサイクル",
-        "設備工事・設備設計",
-        "ビル施設管理・メンテナンス"
-      ],
-      "locations": [
-        "島根県",
-        "岡山県",
-        "山口県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年10月下旬、11月下旬、12月上旬、2027年1月下旬、2月中旬で開催予定 ※個別調整いたします。 ・実施日数 1日",
-      "deadline_text": "2027年2月9日",
-      "deadline": "2027-02-09",
-      "transport_type": "unlimited",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり １人当たりの交通方法を確認し、実費を支給いたします。 東日本から参加される方については調整させていただくことがあります。",
-      "amount_analysis_status": "unlimited",
-      "lodging_provided": true,
-      "lodging_text": "支給あり 前泊が必要な場合はご相談ください。",
-      "eligibility_text": "大学院、大学、高等専門学校の方",
-      "first_seen": "2026-12-05T04:42:22+09:00",
-      "last_checked": "2026-12-05T04:42:22+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "recruit-tech@tec.gr.energia.co.jp"
-      ],
-      "contact_phones": [
-        "070-7575-8896"
-      ],
-      "contact_homepages": [
-        "https://www.e-ckt.jp"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:22+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=107697&optNo=-6lR3",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
       "id": "corp:237869:course:mTzWh",
       "company": "徳島電材(株)",
       "course": "営業のリアルが分かる！同行体験！",
@@ -69621,51 +72367,6 @@
       ]
     },
     {
-      "id": "corp:221396:course:imhUo",
-      "company": "(株)石井設計",
-      "course": "★☆創立100年企業★☆「石井設計」がわかるインターンシップ",
-      "industries": [
-        "建築設計",
-        "設備工事・設備設計",
-        "空間デザイン",
-        "建設コンサルタント"
-      ],
-      "locations": [
-        "群馬県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 8月上旬～9月にかけて複数回実施予定 ・実施日数 5日～2週間未満 ・詳細 5日間の実施を予定しております（その他の日程も相談に応じて開催いたします）",
-      "deadline_text": "2027年2月9日",
-      "deadline": "2027-02-09",
-      "transport_type": "conditional",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 遠方（県外）の場合金額については要相談",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "・大学院理系/大学理系 ・対象学科：建築系学科、電気工学系学科、環境工学系学科 等建築系学科の方",
-      "first_seen": "2026-12-05T04:42:17+09:00",
-      "last_checked": "2026-12-05T04:42:17+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "yamada.risa@ishii-g.jp"
-      ],
-      "contact_phones": [
-        "027-221-1717"
-      ],
-      "contact_homepages": [
-        "https://www.ishii-g.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:17+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=221396&optNo=imhUo",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
       "id": "corp:286324:course:Z4thQ",
       "company": "(株)極楽湯",
       "course": "【店舗開催】極楽湯をまるっと理解！企画立案・無料入浴あり",
@@ -69714,53 +72415,6 @@
       ]
     },
     {
-      "id": "corp:88874:course:yDbAH",
-      "company": "森トラスト(株)",
-      "course": "【森トラスト】＜2days＞Winter Program 2026 森トラストのことをよく知ろう！",
-      "industries": [
-        "不動産",
-        "不動産（管理）",
-        "建築設計"
-      ],
-      "locations": [
-        "東京都"
-      ],
-      "event_dates": [
-        "2027-01-13",
-        "2027-01-14",
-        "2027-02-02",
-        "2027-02-03"
-      ],
-      "schedule_text": "・開催時期 1月13日(水)～1月14日(木) 、2月2日(火)～2月3日(水) ・実施日数 2～4日",
-      "deadline_text": "2027年10月15日",
-      "deadline": "2027-10-15",
-      "transport_type": "conditional",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 首都圏外からお越しの方は一部支給あり",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": true,
-      "lodging_text": "支給あり 首都圏外からお越しの方は一部支給あり",
-      "eligibility_text": "大学・大学院を卒業・修了、もしくは在学中の方で、職歴のない方。",
-      "first_seen": "2026-12-05T04:42:15+09:00",
-      "last_checked": "2026-12-05T04:42:15+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "saiyou@mori-trust.co.jp"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [
-        "https://www.mori-trust.co.jp"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:15+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=88874&optNo=yDbAH",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
       "id": "corp:52325:course:cAtvV",
       "company": "(株)ヨロズ【東証プライム市場上場】",
       "course": "【対面/理系限定】3D-CADを使用した設計業務体験",
@@ -69801,683 +72455,6 @@
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=52325&optNo=cAtvV",
       "implementation_types": [
         "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:95328:course:W9TMa",
-      "company": "三菱電機ビルソリューションズ(株)",
-      "course": "職場実習型インターンシップ【対面開催】",
-      "industries": [
-        "輸送用機器（船舶・航空・宇宙関連など）",
-        "ビル施設管理・メンテナンス",
-        "設備工事・設備設計",
-        "その他電子・電気関連"
-      ],
-      "locations": [
-        "愛知県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年8月、9月、2027年2月 ・実施日数 5日～2週間未満",
-      "deadline_text": "2027年2月13日",
-      "deadline": "2027-02-13",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": true,
-      "lodging_text": "支給あり 通勤時間120分以上を目安",
-      "eligibility_text": "四年生大学・修士の方",
-      "first_seen": "2026-12-05T04:42:13+09:00",
-      "last_checked": "2026-12-05T04:42:13+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "Saiyo.Building-Solutions@nk.MitsubishiElectric.co.jp"
-      ],
-      "contact_phones": [
-        "03-3201-8070"
-      ],
-      "contact_homepages": [
-        "https://www.mebs.co.jp/saiyou/top.html"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:13+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=95328&optNo=W9TMa",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:53338:course:RDoDl",
-      "company": "東芝情報システム(株)",
-      "course": "【対面】半導体設計",
-      "industries": [
-        "情報処理",
-        "ソフトウエア",
-        "半導体・電子・電気機器",
-        "受託開発",
-        "その他電子・電気関連"
-      ],
-      "locations": [
-        "神奈川県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 8、9、12月の月曜～金曜の5日間（お盆、正月休み除く） ・実施日数 5日～2週間未満",
-      "deadline_text": "2026年11月15日",
-      "deadline": "2026-11-15",
-      "transport_type": "unlimited",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 実費相当額を支給します。",
-      "amount_analysis_status": "unlimited",
-      "lodging_provided": true,
-      "lodging_text": "支給あり 出勤に2時間以上かかる場合は、宿泊先を当社で手配します。",
-      "eligibility_text": "★半導体設計に興味があること",
-      "first_seen": "2026-12-05T04:42:11+09:00",
-      "last_checked": "2026-12-05T04:42:11+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "TJsaiyo@ml.toshiba.co.jp"
-      ],
-      "contact_phones": [
-        "044-200-5298",
-        "044-210-6215"
-      ],
-      "contact_homepages": [
-        "https://www.tjsys.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:11+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=53338&optNo=RDoDl",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:696:course:o76Kp",
-      "company": "アコム(株)【三菱UFJフィナンシャル・グループ】",
-      "course": "CM制作やお客さま応対を疑似体験！アコムで働く魅力が分かる1Day仕事体験",
-      "industries": [
-        "消費者金融",
-        "クレジット・信販"
-      ],
-      "locations": [
-        "東京都",
-        "大阪府",
-        "WEB"
-      ],
-      "event_dates": [
-        "2026-11-21",
-        "2027-06-10"
-      ],
-      "schedule_text": "・開催時期 6月10日～11月21日 ・実施日数 1日",
-      "deadline_text": "2026年11月30日",
-      "deadline": "2026-11-30",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし 対面開催の場合、一律1,000円支給します。",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "終日参加可能な方",
-      "first_seen": "2026-12-05T04:42:11+09:00",
-      "last_checked": "2026-12-05T04:42:11+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "0120-308-314"
-      ],
-      "contact_homepages": [],
-      "contact_checked_at": "2026-12-05T04:42:11+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=696&optNo=o76Kp",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:218437:course:hXv8W",
-      "company": "社会福祉法人神戸あゆみの会",
-      "course": "【障害福祉サービスが分かる！】支援の現場を体験しよう",
-      "industries": [
-        "福祉サービス",
-        "専門コンサルティング",
-        "サービス（その他）"
-      ],
-      "locations": [
-        "兵庫県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年7月下旬～9月下旬（夏休み期間） 2026年12月下旬～2027年2月上旬（冬休み期間） ・実施日数 1日 、 2～4日 ・詳細 希望日を伺った後、日程調整を行います。",
-      "deadline_text": "2027年2月8日",
-      "deadline": "2027-02-08",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 交通費支給（法人規程による）",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "学部・学科は不問です。 障害福祉に関心のあるすべての学生さんが対象です。 ご興味のある方ぜひご参加ください。",
-      "first_seen": "2026-12-05T04:42:10+09:00",
-      "last_checked": "2026-12-05T04:42:10+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "info@kobeayumi.or.jp"
-      ],
-      "contact_phones": [
-        "078-965-2005"
-      ],
-      "contact_homepages": [
-        "http://www.kobeayumi.or.jp"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:10+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=218437&optNo=hXv8W",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:294254:course:x2S4-",
-      "company": "福井県庁【薬剤師職】",
-      "course": "教科書ではわからない 福井県庁薬剤師の現場を体験！",
-      "industries": [
-        "官公庁・警察・消防",
-        "医療機関",
-        "調剤薬局",
-        "試験・分析・測定"
-      ],
-      "locations": [
-        "福井県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 ７月～９月の大学夏季休暇、１２月～１月の冬季休暇期間中に実施します。 ・実施日数 5日～2週間未満 ・詳細 インターンシップとアルバイトを兼ねて体験勤務中の日当等をお支払いします。",
-      "deadline_text": "2027年1月15日",
-      "deadline": "2027-01-15",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり ・体験職場までの通勤費は別途支給します。",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": true,
-      "lodging_text": "支給あり ・県外の方など、必要な場合は宿泊先を県で用意します。",
-      "eligibility_text": "薬学生であればどなたでも参加可能です。 勤務日数も相談に応じます。",
-      "first_seen": "2026-12-05T04:42:09+09:00",
-      "last_checked": "2026-12-05T04:42:09+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "iyakushokuei@pref.fukui.lg.jp"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [
-        "https://www.pref.fukui.lg.jp/doc/kenfukubu/seisui/fukuiyakuzaishi.html"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:09+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=294254&optNo=x2S4-",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:71072:course:GpFn2",
-      "company": "ALSOKグループ [グループ募集]",
-      "course": "【営業体験】営業の扉を開ける、理解と実践の場",
-      "industries": [
-        "セキュリティ",
-        "空港サービス",
-        "ビル施設管理・メンテナンス"
-      ],
-      "locations": [
-        "宮城県",
-        "東京都",
-        "愛知県",
-        "大阪府",
-        "福岡県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 4月～2月まで各月1回以上開催予定 ・実施日数 1日",
-      "deadline_text": "2027年2月9日",
-      "deadline": "2027-02-09",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "学部・学科不問です。",
-      "first_seen": "2026-12-05T04:42:07+09:00",
-      "last_checked": "2026-12-05T04:42:07+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "recruit@alsok.co.jp"
-      ],
-      "contact_phones": [
-        "0120-034-314"
-      ],
-      "contact_homepages": [
-        "https://www.alsok.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:07+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=71072&optNo=GpFn2",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:261772:course:ehiJp",
-      "company": "津別町農業協同組合【JAつべつ】",
-      "course": "大自然に囲まれた津別町での1day仕事体験!【宿泊費・交通費支給】",
-      "industries": [
-        "農業協同組合（JA金融機関含む）"
-      ],
-      "locations": [
-        "北海道"
-      ],
-      "event_dates": [
-        "2026-10-06",
-        "2026-12-21",
-        "2027-01-11"
-      ],
-      "schedule_text": "・開催時期 10月6日、9日、13日、16日、20日、27日、30日、12月21日～1月11日に複数日程開催予定 ・実施日数 1日",
-      "deadline_text": "2026年12月30日",
-      "deadline": "2026-12-30",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり JAの規程に基づいた支給とします。 支給上限額/20,000日（道内）",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": true,
-      "lodging_text": "支給あり JAの規程に基づいた支給とします。 支給上限額/10,000日（道内）",
-      "eligibility_text": "大学院・大学・短大の全学部全学科",
-      "first_seen": "2026-12-05T04:42:07+09:00",
-      "last_checked": "2026-12-05T04:42:07+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "nakanishi@jatsubetsu.or.jp",
-        "tsubetsu-noukyou@jatsubetsu.or.jp"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [
-        "https://www.jatsubetsu.or.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:07+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=261772&optNo=ehiJp",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:236693:course:h8pxn",
-      "company": "(株)イノベイションオブメディカルサービス【営業職コース】",
-      "course": "本社限定開催｜見て・触れて・話してわかる！体感型会社説明会【２ｈ】",
-      "industries": [
-        "商社（その他製品）",
-        "商社（精密機器）",
-        "福祉サービス",
-        "リース・レンタル",
-        "商社（薬品・化粧品）"
-      ],
-      "locations": [
-        "神奈川県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 4月～2027年2月 月に3～4回開催予定 ・実施日数 1日",
-      "deadline_text": "2026年12月25日",
-      "deadline": "2026-12-25",
-      "transport_type": "limit",
-      "transport_amount": 5000,
-      "transport_available": true,
-      "transport_original": "支給あり 交通費（上限5,000円）",
-      "amount_analysis_status": "amount_known",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "全学部全学科 ※文理不問",
-      "first_seen": "2026-12-05T04:42:06+09:00",
-      "last_checked": "2026-12-05T04:42:06+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "recruit2027@ims-inc.co.jp"
-      ],
-      "contact_phones": [
-        "046-220-1188"
-      ],
-      "contact_homepages": [
-        "https://www.ims-inc.co.jp/",
-        "https://ameblo.jp/nakayoshipharm/",
-        "https://www.youtube.com/channel/UCR8KVKBcNLKzXbJrUI2IKKA"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:06+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=236693&optNo=h8pxn",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:205284:course:s65Z0",
-      "company": "(株)日本構造橋梁研究所",
-      "course": "橋梁設計を体験しよう！",
-      "industries": [
-        "建設コンサルタント",
-        "専門コンサルティング",
-        "建築設計",
-        "設備工事・設備設計",
-        "空間デザイン"
-      ],
-      "locations": [
-        "東京都",
-        "大阪府"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 8月上旬～9月下旬に随時開催 ・実施日数 5日～2週間未満",
-      "deadline_text": "2027年2月8日",
-      "deadline": "2027-02-08",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 日当に含む",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "土木・建設系学部・学科・研究科に所属されている方",
-      "first_seen": "2026-12-05T04:42:05+09:00",
-      "last_checked": "2026-12-05T04:42:05+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "recruit@jbsi.co.jp"
-      ],
-      "contact_phones": [
-        "03-5825-5121"
-      ],
-      "contact_homepages": [
-        "https://www.jbsi.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:05+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=205284&optNo=s65Z0",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:52962:course:15WnB",
-      "company": "国際自動車グループ【国際自動車(株)[他7社]】 [グループ募集]",
-      "course": "【東京対面】国際自動車（kmグループ）会社見学",
-      "industries": [
-        "陸運（貨物・バス・タクシー）",
-        "サービス（その他）",
-        "旅行・観光",
-        "自動車・自動車部品",
-        "専門店（自動車販売・自動車関連）"
-      ],
-      "locations": [
-        "東京都"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 10月上旬～2月下旬 ※各月1回以上開催 ・実施日数 1日",
-      "deadline_text": "2027年2月28日",
-      "deadline": "2027-02-28",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": false,
-      "transport_original": "交通費欄を特定できませんでした。",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "記載なし",
-      "eligibility_text": "記載なし",
-      "first_seen": "2026-12-05T04:42:03+09:00",
-      "last_checked": "2026-12-05T04:42:03+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "c-station@km-group.jp"
-      ],
-      "contact_phones": [
-        "03-3586-5934"
-      ],
-      "contact_homepages": [],
-      "contact_checked_at": "2026-12-05T04:42:03+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=52962&optNo=15WnB",
-      "implementation_types": [
-        "オープン・カンパニー等"
-      ]
-    },
-    {
-      "id": "corp:241069:course:KQi9I",
-      "company": "(株)ヤマタケ創建",
-      "course": "【5Ｄａｙｓ】施工管理のリアルを体感するインターンシップコース",
-      "industries": [
-        "建設",
-        "住宅",
-        "建築設計",
-        "住宅（リフォーム）",
-        "空間デザイン"
-      ],
-      "locations": [
-        "滋賀県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 6月～9月、12月 毎月１回以上開催予定 ・実施日数 5日～2週間未満",
-      "deadline_text": "2026年12月30日",
-      "deadline": "2026-12-30",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし 当社最寄り駅まで送迎あり",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "特になし",
-      "first_seen": "2026-12-05T04:42:02+09:00",
-      "last_checked": "2026-12-05T04:42:02+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "kato@yamatake-sohken.com",
-        "nisiwaki@yamatake-sohken.com"
-      ],
-      "contact_phones": [
-        "0748-57-1100"
-      ],
-      "contact_homepages": [
-        "http://www.yamatake-sohken.com"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:02+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=241069&optNo=KQi9I",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:95743:course:6YeI1",
-      "company": "(株)三友ファシリティーズデザイン",
-      "course": "設備設計を体験してみよう【フリープログラム】",
-      "industries": [
-        "建築設計"
-      ],
-      "locations": [
-        "長野県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 12月から2月までの期間中、毎月1回開催 ・実施日数 5日～2週間未満",
-      "deadline_text": "2027年2月28日",
-      "deadline": "2027-02-28",
-      "transport_type": "limit",
-      "transport_amount": 30000,
-      "transport_available": true,
-      "transport_original": "支給あり 交通費：支給 ・通勤費支給 ・遠方からの旅費は一部支給（宿泊費と合わせて上限30,000円）",
-      "amount_analysis_status": "amount_known",
-      "lodging_provided": true,
-      "lodging_text": "支給あり 遠方からの学生は、交通費と合わせて上限30,000円",
-      "eligibility_text": "設備設計を学んでいる方 建築を専攻している方 電気・機械を専攻している方 設備設計に興味がある方",
-      "first_seen": "2026-12-05T04:42:01+09:00",
-      "last_checked": "2026-12-05T04:42:01+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "saiyo@sanyu-setsubi.co.jp"
-      ],
-      "contact_phones": [
-        "026-296-7300"
-      ],
-      "contact_homepages": [
-        "https://www.sanyu-setsubi.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:01+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=95743&optNo=6YeI1",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:261758:course:Ebnjy",
-      "company": "(株)マジカナファーム",
-      "course": "◇酪農業界がわかる＆特別案内あり◇街での暮らしもわかる仕事体験コース",
-      "industries": [
-        "農林・水産",
-        "食品"
-      ],
-      "locations": [
-        "北海道",
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年8月に5日間を1回程度 ・実施日数 5日～2週間未満 ・詳細 社員寮もあります！希望によっては5日間以上での開催も可能です。 また、別コースにて日帰りでの見学も受け付けています。",
-      "deadline_text": "2027年2月28日",
-      "deadline": "2027-02-28",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 面談の際にご説明させていただきます。 ※場所によっては交通費支給額上限あり",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": false,
-      "lodging_text": "支給なし マジカナファーム社員寮をご使用いただけます。",
-      "eligibility_text": "特になし 家畜人工授精師職に興味がある方も大歓迎です！",
-      "first_seen": "2026-12-05T04:42:00+09:00",
-      "last_checked": "2026-12-05T04:42:00+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "0155-87-7611"
-      ],
-      "contact_homepages": [
-        "https://www.majikana-farm.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:42:00+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=261758&optNo=Ebnjy",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:77164:course:k-7nB",
-      "company": "(株)フジキン",
-      "course": "※WEB開催：1Day仕事研究※半導体や水素分野で活躍する流体制御システムメーカー【学科不問】",
-      "industries": [
-        "精密機器",
-        "半導体・電子・電気機器",
-        "機械",
-        "化学",
-        "金属製品"
-      ],
-      "locations": [
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 5月下旬、6～7月、8月上旬、9月～1月（月1～3回開催） ・実施日数 1日",
-      "deadline_text": "2027年1月31日",
-      "deadline": "2027-01-31",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "学科不問",
-      "first_seen": "2026-12-05T04:41:58+09:00",
-      "last_checked": "2026-12-05T04:41:58+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "entry-hon@fujikin.co.jp"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [
-        "http://www.fujikin.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:58+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=77164&optNo=k-7nB",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:16:course:rJFS1",
-      "company": "三菱重工業(株)",
-      "course": "【事務系】MHI WINTER WORKSHOP 2026",
-      "industries": [
-        "機械",
-        "輸送用機器（船舶・航空・宇宙関連など）",
-        "プラント・エンジニアリング"
-      ],
-      "locations": [
-        "東京都",
-        "兵庫県",
-        "WEB"
-      ],
-      "event_dates": [
-        "2026-11-25",
-        "2026-12-01",
-        "2026-12-07"
-      ],
-      "schedule_text": "・開催時期 11/25-26、12/1-2、12/7-8 ・実施日数 2～4日 ・詳細 1日目：高砂製作所（兵庫） 2日目：本社（東京）",
-      "deadline_text": "2026年10月15日",
-      "deadline": "2026-10-15",
-      "transport_type": "unknown",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 【営業・調達コース】 仕事体感ワーク（事業×職種）、社員との座談会 【財務コース】 会社概要説明、グループワーク、社員座談会、工場見学",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": false,
-      "lodging_text": "記載なし",
-      "eligibility_text": "記載なし",
-      "first_seen": "2026-12-05T04:41:58+09:00",
-      "last_checked": "2026-12-05T04:41:58+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "bunkei-recruit@mhi.com",
-        "finance-recruit@mhi.com"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [],
-      "contact_checked_at": "2026-12-05T04:41:58+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=16&optNo=rJFS1",
-      "implementation_types": [
-        "オープン・カンパニー等"
       ]
     },
     {
@@ -70771,321 +72748,6 @@
       ],
       "contact_checked_at": "2026-11-23T00:56:28+09:00",
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=74139&optNo=bFYYp",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:83318:course:Kv871",
-      "company": "社会福祉法人旭長寿の森",
-      "course": "個別法人説明会｜90分マンツーマンで実施！",
-      "industries": [
-        "福祉サービス",
-        "医療機関"
-      ],
-      "locations": [
-        "大阪府",
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年10月～2027年2月で毎月1回以上を予定。 詳細が決まった際に改めてご案内させていただきます。 ・実施日数 1日 ・詳細 ご都合が合わない場合は別途相談も可能です。",
-      "deadline_text": "2027年2月9日",
-      "deadline": "2027-02-09",
-      "transport_type": "limit",
-      "transport_amount": 1000,
-      "transport_available": true,
-      "transport_original": "支給あり 1000円まで",
-      "amount_analysis_status": "amount_known",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "記載なし",
-      "first_seen": "2026-12-05T04:41:57+09:00",
-      "last_checked": "2026-12-05T04:41:57+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "06-6926-1122"
-      ],
-      "contact_homepages": [],
-      "contact_checked_at": "2026-12-05T04:41:57+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=83318&optNo=Kv871",
-      "implementation_types": [
-        "オープン・カンパニー等"
-      ]
-    },
-    {
-      "id": "corp:53476:course:ezpXH",
-      "company": "一般財団法人関東電気保安協会",
-      "course": "【技術職向け/対面/1day】電気保安体験型プログラム",
-      "industries": [
-        "財団・社団・その他団体",
-        "電力",
-        "ビル施設管理・メンテナンス",
-        "検査・整備・メンテナンス",
-        "サービス（その他）"
-      ],
-      "locations": [
-        "群馬県",
-        "千葉県",
-        "東京都",
-        "神奈川県"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 26年8月～9月 月2~3回程度 ・実施日数 1日 ・詳細 26年8月～9月 月2~3回程度 業界・企業説明に加え、職場見学、模擬キュービクルや測定器の操作体験等を行います！ 直接「働くイメージ」を感じたい方には全力でおすすめします！ ■事業本部開催 ・品川 ・湘南 ・高崎 にて開催します。 ※日程調整中（決まり次第ご案内いたします） 上記にプラスして、建物の停電点検を行っているところを見学いただけるプログラムです！ ■技術研修所開催（千葉） ※調整中（決まり次第ご案内いたします）",
-      "deadline_text": "2026年11月30日",
-      "deadline": "2026-11-30",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "電気系学生のみなさま",
-      "first_seen": "2026-12-05T04:41:56+09:00",
-      "last_checked": "2026-12-05T04:41:56+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "03-6453-8075"
-      ],
-      "contact_homepages": [
-        "https://www.kdh.or.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:56+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=53476&optNo=ezpXH",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:53918:course:XM9an",
-      "company": "三平興業(株)",
-      "course": "製鉄プラントのメンテナンス業務体験【2ＤＡＹ】",
-      "industries": [
-        "プラント・エンジニアリング",
-        "検査・整備・メンテナンス",
-        "建設",
-        "設備工事・設備設計",
-        "鉄鋼"
-      ],
-      "locations": [
-        "広島県",
-        "WEB"
-      ],
-      "event_dates": [
-        "2026-10-16",
-        "2026-10-20",
-        "2026-10-29",
-        "2026-11-07",
-        "2026-11-13"
-      ],
-      "schedule_text": "・開催時期 10月16日、10月20日、10月29日、11月7日、11月13日 ・実施日数 1日 、 2～4日",
-      "deadline_text": "2027年2月25日",
-      "deadline": "2027-02-25",
-      "transport_type": "limit",
-      "transport_amount": 10000,
-      "transport_available": true,
-      "transport_original": "支給あり 支給あり 会社規定により支給（上限1万円まで）",
-      "amount_analysis_status": "amount_known",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "記載なし",
-      "first_seen": "2026-12-05T04:41:54+09:00",
-      "last_checked": "2026-12-05T04:41:54+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "084-941-2440"
-      ],
-      "contact_homepages": [
-        "https://www.sanpeikogyo.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:54+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=53918&optNo=XM9an",
-      "implementation_types": [
-        "オープン・カンパニー等"
-      ]
-    },
-    {
-      "id": "corp:746:course:xG0Vm",
-      "company": "NECネッツエスアイ(株)",
-      "course": "【まずはここから！社風＆会社理解】NECネッツエスアイ入門セミナー/1dayプログラム",
-      "industries": [
-        "情報処理",
-        "通信・インフラ",
-        "ソフトウエア",
-        "設備工事・設備設計",
-        "セキュリティ"
-      ],
-      "locations": [
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年5月 - 2027年2月の間、各月中旬頃実施予定となります。 ・実施日数 1日",
-      "deadline_text": "2027年2月26日",
-      "deadline": "2027-02-26",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "全学部／全学年 ※文理不問",
-      "first_seen": "2026-12-05T04:41:53+09:00",
-      "last_checked": "2026-12-05T04:41:53+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "0120-45-2300"
-      ],
-      "contact_homepages": [
-        "https://www.nesic.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:53+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=746&optNo=xG0Vm",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:205752:course:TnLth",
-      "company": "原子力エンジニアリング(株)",
-      "course": "【原子力エンジニアリング】オープン・カンパニー！研修体験・現場見学あり！",
-      "industries": [
-        "受託開発",
-        "設備工事・設備設計",
-        "機械設計",
-        "検査・整備・メンテナンス",
-        "ビル施設管理・メンテナンス"
-      ],
-      "locations": [
-        "茨城県",
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 月1回以上開催予定 ・実施日数 1日 ・詳細 要望に応じ柔軟に調整可能",
-      "deadline_text": "2027年2月9日",
-      "deadline": "2027-02-09",
-      "transport_type": "conditional",
-      "transport_amount": null,
-      "transport_available": true,
-      "transport_original": "支給あり 弊社規定に基づき支給します（支給上限有）",
-      "amount_analysis_status": "amount_unknown",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "技術職希望者（全学部・全学科） ※文理問わず参加可能です",
-      "first_seen": "2026-12-05T04:41:52+09:00",
-      "last_checked": "2026-12-05T04:41:52+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "saiyo2@neco-net.co.jp"
-      ],
-      "contact_phones": [
-        "029-287-2828"
-      ],
-      "contact_homepages": [
-        "https://www.neco-net.co.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:52+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=205752&optNo=TnLth",
-      "implementation_types": [
-        "オープン・カンパニー等"
-      ]
-    },
-    {
-      "id": "corp:274763:course:5TNt-",
-      "company": "(株)マイナビパートナーズ",
-      "course": "【東京開催/オンライン開催】実務体験しながら学べる有給プログラム！有名企業に内定者多数輩出！",
-      "industries": [
-        "人材派遣・人材紹介",
-        "各種ビジネスサービス・BPO"
-      ],
-      "locations": [
-        "東京都",
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 2026年12月～2027年12月 ・実施日数 2カ月以上 ・詳細 12ヶ月間のプログラム",
-      "deadline_text": "2027年1月5日",
-      "deadline": "2027-01-05",
-      "transport_type": "limit",
-      "transport_amount": 20000,
-      "transport_available": true,
-      "transport_original": "支給あり 上限：毎月20,000円まで",
-      "amount_analysis_status": "amount_known",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "以下の条件を満たす方で、この12ヵ月のインターンシッププログラムを通じて社会人の基礎となるビジネスコミュニケーションや基本的なスキルを獲得し、真剣にキャリアについて考えたいという強い熱意を持っている方。 ・2028年卒以上（大学3年生、修士1年生以上など） ・障害者手帳をお持ちの方（取得予定の方・申請中の方も含む） ・週3日間以上の参加ができ、1日4時間以上の時間確保が可能な方 ※出勤日は目安、学期中など応相談 ※週10時間以上の勤務 ・会社のガイドや研修内容を踏まえて、PCを使って作業を行うことが可能な方 ・12ヶ月間の長期プログラムを通して成長したい（長期間でもギブアップしない）という想いをお持ちの方 ※手話通訳／字幕を含む情報保障をご希望の方は、本ページ下部に記載の「長期インターンシップ」問い合わせ窓口までご連絡ください",
-      "first_seen": "2026-12-05T04:41:49+09:00",
-      "last_checked": "2026-12-05T04:41:49+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "mpt-careerpro@mynavi.jp"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [
-        "https://careerpro.mpt-shoukai.mynavi.jp/",
-        "https://mpt-shoukai.mynavi.jp/",
-        "https://mpt.mynavi.jp/"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:49+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=274763&optNo=5TNt-",
-      "implementation_types": [
-        "インターンシップ"
-      ]
-    },
-    {
-      "id": "corp:107371:course:VkomV",
-      "company": "(株)ウィルグループ【東証プライム上場】",
-      "course": "【早期特典あり】上場企業グループ全体の魅力を仕掛けろ！次世代の採用戦略を創る「戦略人事」体験ワーク",
-      "industries": [
-        "人材派遣・人材紹介",
-        "コンサルティングファーム",
-        "食品",
-        "スポーツ・レジャー用品（メーカー）",
-        "広告"
-      ],
-      "locations": [
-        "WEB"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 11月下旬から2月下旬の間で毎月1回以上開催予定 ・実施日数 1日",
-      "deadline_text": "2027年2月8日",
-      "deadline": "2027-02-08",
-      "transport_type": "none",
-      "transport_amount": 0,
-      "transport_available": false,
-      "transport_original": "支給なし",
-      "amount_analysis_status": "no_transport",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "全学年全学部全学科",
-      "first_seen": "2026-12-05T04:41:49+09:00",
-      "last_checked": "2026-12-05T04:41:49+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [
-        "will_saiyou@willgroup.co.jp"
-      ],
-      "contact_phones": [],
-      "contact_homepages": [],
-      "contact_checked_at": "2026-12-05T04:41:49+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=107371&optNo=VkomV",
       "implementation_types": [
         "仕事体験"
       ]
@@ -71471,47 +73133,6 @@
       ],
       "contact_checked_at": "2026-11-23T00:52:11+09:00",
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=93121&optNo=RDac0",
-      "implementation_types": [
-        "仕事体験"
-      ]
-    },
-    {
-      "id": "corp:112853:course:d8V23",
-      "company": "ジーアンドエスエンジニアリング(株)",
-      "course": "【東京支社】建設コンサルタントの業務体験！",
-      "industries": [
-        "建設コンサルタント",
-        "専門コンサルティング"
-      ],
-      "locations": [
-        "東京都"
-      ],
-      "event_dates": [],
-      "schedule_text": "・開催時期 11月～2027年2月（毎月1回以上開催予定） ・実施日数 1日 、 2～4日 、 5日～2週間未満",
-      "deadline_text": "2027年2月9日",
-      "deadline": "2027-02-09",
-      "transport_type": "limit",
-      "transport_amount": 10000,
-      "transport_available": true,
-      "transport_original": "支給あり 交通費支給 (上限有り） 上限：10,000円まで",
-      "amount_analysis_status": "amount_known",
-      "lodging_provided": false,
-      "lodging_text": "支給なし",
-      "eligibility_text": "大学・大学院在籍の方で理系の方",
-      "first_seen": "2026-12-05T04:41:47+09:00",
-      "last_checked": "2026-12-05T04:41:47+09:00",
-      "is_new": true,
-      "status": "open",
-      "closed_at": null,
-      "contact_emails": [],
-      "contact_phones": [
-        "03-5378-5800"
-      ],
-      "contact_homepages": [
-        "http://www.gands.co.jp/index.html"
-      ],
-      "contact_checked_at": "2026-12-05T04:41:47+09:00",
-      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112853&optNo=d8V23",
       "implementation_types": [
         "仕事体験"
       ]
