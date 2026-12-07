@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-07T09:37:17+09:00",
-  "last_mode": "detail_batch",
+  "generated_at": "2026-12-07T10:43:39+09:00",
+  "last_mode": "cleanup",
   "stats": {
     "catalog_courses": 20782,
     "collected_courses": 20678,
-    "displayed_courses": 3716,
+    "displayed_courses": 3721,
     "transport_supported_courses": 15220,
     "excluded_kanto_only_courses": 4028,
-    "excluded_closed_courses": 4800,
-    "excluded_expired_courses": 1484,
-    "excluded_science_only_courses": 1192,
-    "amount_known_courses": 1786,
-    "amount_unlimited_courses": 330,
-    "amount_unknown_courses": 1600,
+    "excluded_closed_courses": 4792,
+    "excluded_expired_courses": 1485,
+    "excluded_science_only_courses": 1194,
+    "amount_known_courses": 1789,
+    "amount_unlimited_courses": 331,
+    "amount_unknown_courses": 1601,
     "excluded_no_transport_courses": 5458,
     "discovered_links_this_run": 0,
     "new_courses_this_run": 0,
-    "details_attempted_this_run": 560,
-    "details_checked_this_run": 537,
-    "details_closed_this_run": 23,
+    "details_attempted_this_run": 150,
+    "details_checked_this_run": 30,
+    "details_closed_this_run": 120,
     "detail_failures_this_run": 0,
     "database_courses": 20678
   },
@@ -33635,6 +33635,51 @@
       "kanto_only": false
     },
     {
+      "id": "corp:284344:course:pvY8f",
+      "company": "西部ガス建設(株)",
+      "course": "★年内最後★施工現場まるわかり見学ツアー！",
+      "industries": [
+        "建設",
+        "建築設計",
+        "住宅",
+        "住宅（リフォーム）"
+      ],
+      "locations": [
+        "福岡県"
+      ],
+      "event_dates": [
+        "2026-12-09"
+      ],
+      "schedule_text": "・開催時期 2026年12月9日 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "fixed",
+      "transport_amount": 2000,
+      "transport_available": true,
+      "transport_original": "支給あり 福岡市内は1日2000円！ 他地域、県外もお住いの地域により当社規定の交通費を支給致します。",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "記載なし",
+      "eligibility_text": "専門学生・4年制大学の方",
+      "first_seen": "2026-10-02T08:15:20+09:00",
+      "last_checked": "2026-12-07T10:46:04+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "092-751-4161"
+      ],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-07T10:46:04+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=284344&optNo=pvY8f",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
       "id": "corp:223746:course:I4DHy",
       "company": "象印ファクトリー・ジャパン(株)",
       "course": "生産100万台突破！炎舞炊きの生産現場見学＆先輩座談会【2時間】★特典付き",
@@ -59555,6 +59600,57 @@
       ],
       "contact_checked_at": "2026-12-06T18:09:20+09:00",
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=76039&optNo=dxcDY",
+      "implementation_types": [
+        "インターンシップ"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:75304:course:jWFXX",
+      "company": "奥野製薬工業(株)",
+      "course": "【対面5days・語学力不問】海外営業を実務レベルで体験！先輩フィードバック、実務体験あり",
+      "industries": [
+        "化学",
+        "ガラス・セラミックス",
+        "食品",
+        "機械設計",
+        "プラント・エンジニアリング"
+      ],
+      "locations": [
+        "大阪府"
+      ],
+      "event_dates": [
+        "2027-03-08",
+        "2027-03-12"
+      ],
+      "schedule_text": "・開催時期 3月8日～3月12日 ・実施日数 5日～2週間未満",
+      "deadline_text": "2027年1月17日",
+      "deadline": "2027-01-17",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 会社規定に則り、支給させていただきます。",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 会社規定に則り、宿泊場所をご用意もしくは宿泊費を支給させていただきます。",
+      "eligibility_text": "「多言語を使ったビジネスにチャレンジしたい！」という意欲をお持ちの方 2028年ご卒業予定以上の方",
+      "first_seen": "2026-07-18T22:27:45+09:00",
+      "last_checked": "2026-12-07T10:48:36+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyou@okuno.co.jp"
+      ],
+      "contact_phones": [
+        "06-6961-7781"
+      ],
+      "contact_homepages": [
+        "https://www.okuno.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-07T10:48:36+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=75304&optNo=jWFXX",
       "implementation_types": [
         "インターンシップ"
       ],
@@ -116917,6 +117013,48 @@
       "kanto_only": false
     },
     {
+      "id": "corp:109136:course:ppnrO",
+      "company": "しまなみ造船(株)【今治造船グループ】",
+      "course": "【伯方島にて開催！】造船業界体験3days仕事体験！",
+      "industries": [
+        "輸送用機器（船舶・航空・宇宙関連など）"
+      ],
+      "locations": [
+        "愛媛県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 1月～2月に開催予定 ・実施日数 2～4日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "unlimited",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 現住所からの移動にかかる公共交通機関費用は弊社全額負担。",
+      "amount_analysis_status": "unlimited",
+      "lodging_provided": true,
+      "lodging_text": "支給あり 弊社全額負担で今治国際ホテルに宿泊。",
+      "eligibility_text": "交通費や宿泊費を負担させていただきますので、参加確認の為、WEB開催のオープン・カンパニーへの参加を推奨しております。 ご都合の合う日程を「セミナー画面」より選択いただき参加をお願いいたします。",
+      "first_seen": "2026-07-18T19:45:43+09:00",
+      "last_checked": "2026-12-07T10:44:31+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "0897-72-1121"
+      ],
+      "contact_homepages": [
+        "https://shimanami-shipyard.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-07T10:44:31+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=109136&optNo=ppnrO",
+      "implementation_types": [
+        "仕事体験"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
       "id": "corp:61870:course:Q8uuW",
       "company": "たんぽぽ薬局(株)【薬剤師】",
       "course": "【愛知学院大学3年生限定】見て・聴いて・体感！【薬局DX】AI薬歴と店舗で知る「次世代薬局のリアル」",
@@ -167581,6 +167719,97 @@
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=92734&optNo=iza2s",
       "implementation_types": [
         "仕事体験"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:90580:course:IVRTa",
+      "company": "社会福祉法人協同福祉会（あすなら苑 他）",
+      "course": "各回3名限定！昼食・カジュアル面談付き 【1day】事業所見学ツアー",
+      "industries": [
+        "福祉サービス",
+        "幼稚園・保育園"
+      ],
+      "locations": [
+        "奈良県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 11月、12月の随時開催 ・実施日数 1日",
+      "deadline_text": "2026年12月30日",
+      "deadline": "2026-12-30",
+      "transport_type": "limit",
+      "transport_amount": 10000,
+      "transport_available": true,
+      "transport_original": "支給あり 公共交通機関のみ実費支給（上限1万円まで）。印鑑要。",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "短大、専門、高専、大学、大学院の方。 文理不問。低回生の方の参加も歓迎します。",
+      "first_seen": "2026-07-18T22:22:45+09:00",
+      "last_checked": "2026-12-07T10:46:28+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "r.onjyou@asunaraen.com"
+      ],
+      "contact_phones": [
+        "0743-57-1165"
+      ],
+      "contact_homepages": [
+        "https://asunaraen.or.jp/"
+      ],
+      "contact_checked_at": "2026-12-07T10:46:28+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=90580&optNo=IVRTa",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:90580:course:Iqu8d",
+      "company": "社会福祉法人協同福祉会（あすなら苑 他）",
+      "course": "【選べる開催地/WEB】各回1名限定！業界研究＆カジュアル面談のセミナー",
+      "industries": [
+        "福祉サービス",
+        "幼稚園・保育園"
+      ],
+      "locations": [
+        "奈良県",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 11月、12月の随時開催 ・実施日数 1日",
+      "deadline_text": "2026年12月30日",
+      "deadline": "2026-12-30",
+      "transport_type": "limit",
+      "transport_amount": 10000,
+      "transport_available": true,
+      "transport_original": "支給あり 公共交通機関のみ実費支給（上限１万円まで）。印鑑要。",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "短大、専門、高専、大学、大学院を卒業見込みの方。 文理不問。低回生の方の参加も歓迎します。",
+      "first_seen": "2026-07-18T22:06:59+09:00",
+      "last_checked": "2026-12-07T10:45:23+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "r.onjyou@asunaraen.com"
+      ],
+      "contact_phones": [
+        "0743-57-1165"
+      ],
+      "contact_homepages": [
+        "https://asunaraen.or.jp/"
+      ],
+      "contact_checked_at": "2026-12-07T10:45:23+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=90580&optNo=Iqu8d",
+      "implementation_types": [
+        "オープン・カンパニー等"
       ],
       "science_only": false,
       "kanto_only": false
