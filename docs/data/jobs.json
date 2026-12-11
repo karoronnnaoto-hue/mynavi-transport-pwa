@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T14:56:40+09:00",
-  "last_mode": "refresh",
+  "generated_at": "2026-12-11T19:23:29+09:00",
+  "last_mode": "cleanup",
   "stats": {
     "catalog_courses": 20886,
     "collected_courses": 20781,
-    "displayed_courses": 3682,
+    "displayed_courses": 3685,
     "transport_supported_courses": 15242,
     "excluded_kanto_only_courses": 4037,
-    "excluded_closed_courses": 4874,
-    "excluded_expired_courses": 1482,
-    "excluded_science_only_courses": 1167,
-    "amount_known_courses": 1774,
+    "excluded_closed_courses": 4864,
+    "excluded_expired_courses": 1485,
+    "excluded_science_only_courses": 1171,
+    "amount_known_courses": 1776,
     "amount_unlimited_courses": 327,
-    "amount_unknown_courses": 1581,
+    "amount_unknown_courses": 1582,
     "excluded_no_transport_courses": 5539,
     "discovered_links_this_run": 0,
     "new_courses_this_run": 0,
-    "details_attempted_this_run": 350,
-    "details_checked_this_run": 350,
-    "details_closed_this_run": 0,
+    "details_attempted_this_run": 150,
+    "details_checked_this_run": 22,
+    "details_closed_this_run": 128,
     "detail_failures_this_run": 0,
     "database_courses": 20781
   },
@@ -8149,6 +8149,58 @@
       ],
       "contact_checked_at": "2026-12-06T04:16:49+09:00",
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=222907&optNo=lEAFd",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:55373:course:jb2pV",
+      "company": "(株)システムベース",
+      "course": "【対面/オンライン】現場社員との交流も可能！IT企業の魅力を直接お届けするオープン・カンパニー",
+      "industries": [
+        "ソフトウエア",
+        "情報処理",
+        "商社（ソフトウエア）"
+      ],
+      "locations": [
+        "岩手県",
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-08-26",
+        "2026-09-08",
+        "2027-01-13",
+        "2027-01-27"
+      ],
+      "schedule_text": "・開催時期 8月26日、9月8日、１月13日、１月27日 ・実施日数 1日",
+      "deadline_text": "2027年1月22日",
+      "deadline": "2027-01-22",
+      "transport_type": "fixed",
+      "transport_amount": 2000,
+      "transport_available": true,
+      "transport_original": "支給あり 対面の場合、一律2,000円支給",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-07-18T21:38:57+09:00",
+      "last_checked": "2026-12-11T19:27:05+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "job-info@systembase.co.jp"
+      ],
+      "contact_phones": [
+        "0197-71-1111"
+      ],
+      "contact_homepages": [
+        "https://www.systembase.co.jp/recruit/"
+      ],
+      "contact_checked_at": "2026-12-11T19:27:05+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=55373&optNo=jb2pV",
       "implementation_types": [
         "オープン・カンパニー等"
       ],
@@ -107875,6 +107927,53 @@
       "kanto_only": false
     },
     {
+      "id": "corp:105000:course:tqzkq",
+      "company": "(株)角館芝浦電子",
+      "course": "【交通費支給】Cコース ★1Day仕事体験/装置設計・作製 体験コース＜設計・組立・プログラミング＞",
+      "industries": [
+        "半導体・電子・電気機器",
+        "精密機器",
+        "自動車・自動車部品",
+        "その他電子・電気関連"
+      ],
+      "locations": [
+        "秋田県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 自由に選べる日程！12月～2月 各月週3～4回開催 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "limit",
+      "transport_amount": 30000,
+      "transport_available": true,
+      "transport_original": "支給あり 公共交通機関でお越しの方：全額支給（ただし上限３万円まで） 自家用車でお越しの方：一律３千円を支給 ※遠方よりご来場の方は要相談となります。",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "特になし 遠方よりご来場の方は要相談",
+      "first_seen": "2026-07-18T19:09:47+09:00",
+      "last_checked": "2026-12-11T19:25:38+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "saiyo@k-shibaura.co.jp"
+      ],
+      "contact_phones": [
+        "0187-54-3210"
+      ],
+      "contact_homepages": [
+        "https://www.k-shibaura.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-11T19:25:38+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=105000&optNo=tqzkq",
+      "implementation_types": [
+        "仕事体験"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
       "id": "corp:213622:course:j05g0",
       "company": "(株)計測リサーチコンサルタント",
       "course": "【WEB開催】ひと味違う、建設コンサルタントを体感！",
@@ -129655,6 +129754,52 @@
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=200742&optNo=2lfd1",
       "implementation_types": [
         "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:99453:course:voV47",
+      "company": "三協ワシメタル(株)【三協立山グループ】",
+      "course": "1DAY！新幹線や自動車、日常を支えるアルミ製品／本格鋳造仕事体験",
+      "industries": [
+        "金属製品",
+        "自動車・自動車部品"
+      ],
+      "locations": [
+        "富山県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 12月・1月・2月開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月28日",
+      "deadline": "2027-02-28",
+      "transport_type": "conditional",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 一部支給有り（県外から参加される場合は要相談）",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "■こんな人におすすめです ・「技術力」を着実に実につけたい人 ・コツコツと経験を積み重ねることに興味がある人 ・砂やアルミなど「材料」についての理解を深めたい人 ■当社の仕事体験にご興味がある方へ 当社の技術についてなど、突っ込んだ質問をしたい方、 喜んで解答します！何でもお聞きください。 自分の学んでいることがどう活かせるか確かめてもいいかも!?",
+      "first_seen": "2026-07-19T04:04:04+09:00",
+      "last_checked": "2026-12-11T19:26:10+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "c-shibata@st-grp.co.jp",
+        "swm-post@st-grp.co.jp"
+      ],
+      "contact_phones": [
+        "0766-21-2345"
+      ],
+      "contact_homepages": [
+        "https://www.sankyo-washimetal.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-11T19:26:10+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=99453&optNo=voV47",
+      "implementation_types": [
+        "仕事体験"
       ],
       "science_only": false,
       "kanto_only": false
