@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-13T11:03:16+09:00",
-  "last_mode": "detail_batch",
+  "generated_at": "2026-12-13T17:41:24+09:00",
+  "last_mode": "cleanup",
   "stats": {
     "catalog_courses": 20933,
     "collected_courses": 20828,
-    "displayed_courses": 3657,
+    "displayed_courses": 3660,
     "transport_supported_courses": 15251,
     "excluded_kanto_only_courses": 4040,
-    "excluded_closed_courses": 4886,
-    "excluded_expired_courses": 1509,
+    "excluded_closed_courses": 4880,
+    "excluded_expired_courses": 1512,
     "excluded_science_only_courses": 1159,
-    "amount_known_courses": 1755,
+    "amount_known_courses": 1758,
     "amount_unlimited_courses": 331,
     "amount_unknown_courses": 1571,
     "excluded_no_transport_courses": 5577,
     "discovered_links_this_run": 0,
     "new_courses_this_run": 0,
-    "details_attempted_this_run": 560,
-    "details_checked_this_run": 554,
-    "details_closed_this_run": 6,
+    "details_attempted_this_run": 150,
+    "details_checked_this_run": 24,
+    "details_closed_this_run": 126,
     "detail_failures_this_run": 0,
     "database_courses": 20828
   },
@@ -2338,6 +2338,59 @@
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=271221&optNo=5aqiX",
       "implementation_types": [
         "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:84945:course:bK2io",
+      "company": "(株)FSK",
+      "course": "【5Days】ゼロからつくる！アプリ開発体験",
+      "industries": [
+        "情報処理",
+        "ソフトウエア"
+      ],
+      "locations": [
+        "福島県",
+        "WEB"
+      ],
+      "event_dates": [
+        "2026-08-17",
+        "2026-08-21",
+        "2026-09-07",
+        "2026-09-11",
+        "2027-08-03",
+        "2027-08-07"
+      ],
+      "schedule_text": "・開催時期 8月3日～8月7日、8月17日～8月21日、9月7日～9月11日 ・実施日数 5日～2週間未満",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "limit",
+      "transport_amount": 5000,
+      "transport_available": true,
+      "transport_original": "支給あり 対面参加の方は交通費支給いたします。 上限5,000円（5,000円未満は実費負担）",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "WEB参加希望者は、通信環境の整っている場所からご参加ください。",
+      "first_seen": "2026-07-18T22:55:51+09:00",
+      "last_checked": "2026-12-13T17:46:50+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "soumu@fsk-brain.co.jp"
+      ],
+      "contact_phones": [
+        "0246-27-1133"
+      ],
+      "contact_homepages": [
+        "https://www.fsk-brain.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-13T17:46:50+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=84945&optNo=bK2io",
+      "implementation_types": [
+        "インターンシップ"
       ],
       "science_only": false,
       "kanto_only": false
@@ -88305,6 +88358,55 @@
       "kanto_only": false
     },
     {
+      "id": "corp:243378:course:cHGZd",
+      "company": "(株)三條機械製作所",
+      "course": "【対面・ウェブ開催】短時間でBtoBの仕事を知る！職種別オープン・カンパニー",
+      "industries": [
+        "機械",
+        "自動車・自動車部品",
+        "プラント・エンジニアリング",
+        "金属製品",
+        "輸送用機器（船舶・航空・宇宙関連など）"
+      ],
+      "locations": [
+        "新潟県",
+        "WEB"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 １月、２月 ・実施日数 1日 ・詳細 半日で開催いたします。",
+      "deadline_text": "2027年2月27日",
+      "deadline": "2027-02-27",
+      "transport_type": "limit",
+      "transport_amount": 20000,
+      "transport_available": true,
+      "transport_original": "支給あり 公共交通機関利用分を上限2万円まで補助します。領収書等、金額のわかる書類をご提出下さい。 （公共交通機関、高速道路、タクシーも含む)",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "記載なし",
+      "first_seen": "2026-07-18T20:29:58+09:00",
+      "last_checked": "2026-12-13T17:46:13+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [
+        "soumu@sanjokikai.co.jp"
+      ],
+      "contact_phones": [
+        "0256-45-3131"
+      ],
+      "contact_homepages": [
+        "https://www.sanjokikai.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-13T17:46:13+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=243378&optNo=cHGZd",
+      "implementation_types": [
+        "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
       "id": "corp:219715:course:4qv9z",
       "company": "(株)三澤牧場",
       "course": "【充実体験コース】【交通費・宿泊費支給有】4daysプログラム/2種類の仕事を体験",
@@ -166441,6 +166543,48 @@
       ],
       "contact_checked_at": "2026-12-01T11:25:42+09:00",
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=207934&optNo=d6iQV",
+      "implementation_types": [
+        "仕事体験"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:211656:course:ijCYo",
+      "company": "社会福祉法人福寿園",
+      "course": "【グローバル人財課のスタッフに密着1day体験】",
+      "industries": [
+        "福祉サービス",
+        "ホテル・旅館",
+        "医療機関",
+        "幼稚園・保育園",
+        "サービス（その他）"
+      ],
+      "locations": [
+        "愛知県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 4月～9月下旬まで毎月1回予定 ・実施日数 1日 、 2週間～1カ月未満",
+      "deadline_text": "2027年1月20日",
+      "deadline": "2027-01-20",
+      "transport_type": "fixed",
+      "transport_amount": 1000,
+      "transport_available": true,
+      "transport_original": "支給あり 1000円",
+      "amount_analysis_status": "amount_known",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学年",
+      "first_seen": "2026-07-18T21:43:07+09:00",
+      "last_checked": "2026-12-13T17:44:23+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [],
+      "contact_homepages": [],
+      "contact_checked_at": "2026-12-13T17:44:23+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=211656&optNo=ijCYo",
       "implementation_types": [
         "仕事体験"
       ],
