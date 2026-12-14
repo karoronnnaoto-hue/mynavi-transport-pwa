@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-14T15:08:11+09:00",
-  "last_mode": "detail_batch",
+  "generated_at": "2026-12-14T18:08:02+09:00",
+  "last_mode": "cleanup",
   "stats": {
     "catalog_courses": 20959,
     "collected_courses": 20854,
-    "displayed_courses": 3677,
+    "displayed_courses": 3678,
     "transport_supported_courses": 15253,
     "excluded_kanto_only_courses": 4042,
-    "excluded_closed_courses": 4903,
-    "excluded_expired_courses": 1467,
-    "excluded_science_only_courses": 1164,
+    "excluded_closed_courses": 4897,
+    "excluded_expired_courses": 1470,
+    "excluded_science_only_courses": 1166,
     "amount_known_courses": 1761,
     "amount_unlimited_courses": 337,
-    "amount_unknown_courses": 1579,
+    "amount_unknown_courses": 1580,
     "excluded_no_transport_courses": 5601,
     "discovered_links_this_run": 0,
     "new_courses_this_run": 0,
-    "details_attempted_this_run": 560,
-    "details_checked_this_run": 539,
-    "details_closed_this_run": 21,
+    "details_attempted_this_run": 150,
+    "details_checked_this_run": 23,
+    "details_closed_this_run": 127,
     "detail_failures_this_run": 0,
     "database_courses": 20854
   },
@@ -141245,6 +141245,53 @@
       "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=105949&optNo=IS50U",
       "implementation_types": [
         "オープン・カンパニー等"
+      ],
+      "science_only": false,
+      "kanto_only": false
+    },
+    {
+      "id": "corp:202970:course:rLwMW",
+      "company": "四電エナジーサービス(株)【四国電力グループ】",
+      "course": "【対面開催（徳島・高知・愛媛）】1day仕事体験（文理不問！！）",
+      "industries": [
+        "商社（電子・電気機器・OA機器）",
+        "商社（機械・プラント・環境）",
+        "商社（インテリア・住宅関連）",
+        "設備工事・設備設計"
+      ],
+      "locations": [
+        "徳島県",
+        "愛媛県",
+        "高知県"
+      ],
+      "event_dates": [],
+      "schedule_text": "・開催時期 2027年1月～2月で開催予定 ・実施日数 1日",
+      "deadline_text": "2027年2月9日",
+      "deadline": "2027-02-09",
+      "transport_type": "unknown",
+      "transport_amount": null,
+      "transport_available": true,
+      "transport_original": "支給あり 上限あり",
+      "amount_analysis_status": "amount_unknown",
+      "lodging_provided": false,
+      "lodging_text": "支給なし",
+      "eligibility_text": "全学部・全学科 ※文系理系不問ですので、お気軽にご応募ください！",
+      "first_seen": "2026-07-18T21:09:02+09:00",
+      "last_checked": "2026-12-14T18:13:45+09:00",
+      "is_new": false,
+      "status": "open",
+      "closed_at": null,
+      "contact_emails": [],
+      "contact_phones": [
+        "090-4504-1312"
+      ],
+      "contact_homepages": [
+        "http://www.yonden-yes.co.jp/"
+      ],
+      "contact_checked_at": "2026-12-14T18:13:45+09:00",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=202970&optNo=rLwMW",
+      "implementation_types": [
+        "仕事体験"
       ],
       "science_only": false,
       "kanto_only": false
