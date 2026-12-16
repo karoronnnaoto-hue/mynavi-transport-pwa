@@ -70,7 +70,7 @@ function loadJson(filePath, fallback) {
 
 function saveJson(filePath, value) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+  fs.writeFileSync(filePath, `${JSON.stringify(value)}\n`, "utf8");
 }
 
 function jstNow() {

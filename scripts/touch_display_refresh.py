@@ -38,7 +38,7 @@ def touch(path: Path, now: datetime, once_per_day: bool = False) -> bool:
     stats["discovered_links_this_run"] = 0
     stats["new_courses_this_run"] = 0
     stats["details_checked_this_run"] = 0
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return True
 
 

@@ -70,7 +70,7 @@ def load_json(path: Path, default):
 
 def save_json(path: Path, value) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
+    path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def normalize_digits(value: str) -> str:
@@ -599,6 +599,33 @@ def close_catalog_record(catalog: dict, key: str, now: datetime) -> str:
     return checked_at
 
 
+def prune_expired_and_closed(
+    catalog: dict,
+    items_by_id: dict,
+    today: date,
+    grace_days: int = 0,
+) -> tuple[int, int]:
+    """締切・実施日程を過ぎた案件と募集終了案件を items と catalog から削除する。"""
+    cutoff = today - timedelta(days=max(0, grace_days))
+    pruned_item_ids: set[str] = set()
+    for key, item in list(items_by_id.items()):
+        if item.get("status", "open") != "open" or is_expired(item, cutoff):
+            del items_by_id[key]
+            pruned_item_ids.add(key)
+
+    urls = catalog.get("urls", {})
+    pruned_catalog_count = 0
+    for key in list(urls.keys()):
+        record = urls[key]
+        if key in pruned_item_ids or (
+            key not in items_by_id and record.get("status") in {"closed", "cancelled"}
+        ):
+            del urls[key]
+            pruned_catalog_count += 1
+
+    return len(pruned_item_ids), pruned_catalog_count
+
+
 def balance_candidates_by_implementation(
     candidates: list[tuple[int, str, str, str]],
     catalog: dict,
@@ -645,6 +672,8 @@ def write_outputs(
     attempted: int = 0,
     closed: int = 0,
     failures: int = 0,
+    pruned_items: int = 0,
+    pruned_catalog: int = 0,
 ) -> None:
     collected_items = dedupe_items(list(items_by_id.values()))
     transport_items = [item for item in collected_items if has_transport_support(item)]
@@ -681,6 +710,8 @@ def write_outputs(
         "details_checked_this_run": checked,
         "details_closed_this_run": closed,
         "detail_failures_this_run": failures,
+        "pruned_items_this_run": pruned_items,
+        "pruned_catalog_this_run": pruned_catalog,
         "database_courses": len(collected_items),
     }
     save_json(DB, {
@@ -702,7 +733,7 @@ def write_outputs(
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["discover", "refresh", "urgent", "cleanup", "all", "rebuild"], default="all")
+    parser.add_argument("--mode", choices=["discover", "refresh", "urgent", "cleanup", "prune", "all", "rebuild"], default="all")
     parser.add_argument("--limit", type=int, default=MAX_DETAIL_PAGES_PER_RUN, help="詳細取得件数。0以下で無制限。")
     parser.add_argument("--list-pages", type=int, default=MAX_LIST_PAGES_PER_RUN, help="一覧巡回ページ数。0以下で次ページが尽きるまで。")
     parser.add_argument("--request-interval", type=float, default=REQUEST_INTERVAL_SECONDS)
@@ -710,6 +741,17 @@ def main() -> None:
         "--skip-list-discovery",
         action="store_true",
         help="一覧取得を省略し、事前にブラウザ更新されたカタログを使用する。",
+    )
+    parser.add_argument(
+        "--prune",
+        action="store_true",
+        help="締切・最終日程を過ぎた案件と募集終了案件をDBとカタログから削除する。",
+    )
+    parser.add_argument(
+        "--prune-grace-days",
+        type=int,
+        default=0,
+        help="期限切れ案件を削除するまでの猶予日数（0で締切・最終日程を過ぎたら即削除）。",
     )
     args = parser.parse_args()
 
@@ -777,6 +819,17 @@ def main() -> None:
     if args.mode == "refresh" and detail_candidates and checked + closed == 0:
         raise RuntimeError(f"Mynavi refresh failed for all {len(detail_candidates)} selected records")
 
+    pruned_items = 0
+    pruned_catalog = 0
+    if args.mode == "prune" or args.prune:
+        pruned_items, pruned_catalog = prune_expired_and_closed(
+            catalog,
+            items_by_id,
+            now.date(),
+            grace_days=args.prune_grace_days,
+        )
+        print(f"pruned expired/closed: items={pruned_items} catalog={pruned_catalog} grace_days={args.prune_grace_days}")
+
     write_outputs(
         catalog,
         crawl_state,
@@ -789,6 +842,8 @@ def main() -> None:
         len(detail_candidates),
         closed,
         failures,
+        pruned_items=pruned_items,
+        pruned_catalog=pruned_catalog,
     )
 
 

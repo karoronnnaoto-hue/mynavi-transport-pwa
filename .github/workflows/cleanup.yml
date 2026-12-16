@@ -1,6 +1,22 @@
 name: Clean up closed internships
 on:
   workflow_dispatch:
+    inputs:
+      prune_only:
+        description: '期限切れ・終了案件を即削除する（HTTP通信なし・数秒で完了）'
+        required: false
+        default: false
+        type: boolean
+      grace_days:
+        description: '締切・最終日程から何日過ぎた案件を削除するか（0で過ぎたら即削除）'
+        required: false
+        default: '0'
+        type: string
+      compact_git_history:
+        description: 'リポジトリのGit履歴を1コミットに整理して軽量化する（force push）'
+        required: false
+        default: false
+        type: boolean
   schedule:
     - cron: '47 18 * * *'
 permissions:
@@ -15,19 +31,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python scripts/scrape.py --mode cleanup --limit 150
+      - name: Prune expired and closed internships only
+        if: ${{ github.event.inputs.prune_only == 'true' }}
+        run: python scripts/scrape.py --mode prune --prune-grace-days "${{ github.event.inputs.grace_days || '0' }}"
+      - name: Check and prune closed/expired internships
+        if: ${{ github.event.inputs.prune_only != 'true' }}
+        run: python scripts/scrape.py --mode cleanup --limit 150 --prune --prune-grace-days "${{ github.event.inputs.grace_days || '0' }}"
       - name: Commit changed data
+        if: ${{ github.event.inputs.compact_git_history != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/jobs.json docs/data/company_contacts.csv data/items.json data/company_contacts.json data/catalog.json data/crawl_state.json
           git diff --cached --quiet && exit 0
-          git commit -m "Clean up closed internships"
+          git commit -m "Clean up closed and expired internships"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin HEAD:"${GITHUB_REF_NAME}"
+      - name: Compact repository Git history
+        if: ${{ github.event.inputs.compact_git_history == 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan clean-main
+          git add -A
+          git commit -m "Compact repository history and prune expired internships"
+          git branch -M clean-main "${GITHUB_REF_NAME}"
+          git push --force origin "${GITHUB_REF_NAME}"

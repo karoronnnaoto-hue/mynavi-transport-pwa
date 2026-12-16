@@ -1,6 +1,6 @@
-from datetime import datetime
+from datetime import date, datetime
 
-from scripts.scrape import JST, amount_analysis_status, balance_candidates_by_implementation, canonical_url, classify, close_catalog_record, course_key, dedupe_items, extract_detail_links, has_transport_support, implementation_type_for_seed, is_kanto_only, is_science_only, parse_dates, parse_detail, select_candidates, without_kanto_locations
+from scripts.scrape import JST, amount_analysis_status, balance_candidates_by_implementation, canonical_url, classify, close_catalog_record, course_key, dedupe_items, extract_detail_links, has_transport_support, implementation_type_for_seed, is_kanto_only, is_science_only, parse_dates, parse_detail, prune_expired_and_closed, select_candidates, without_kanto_locations
 
 def test_money():
     assert classify('交通費 上限30,000円まで支給') == ('limit', 30000)
@@ -122,3 +122,53 @@ def test_close_catalog_record_persists_terminal_state_without_history_item():
     assert checked_at == "2026-10-18T12:00:00+09:00"
     assert catalog["urls"]["course"]["last_checked"] == checked_at
     assert catalog["urls"]["course"]["status"] == "closed"
+
+
+def test_prune_expired_and_closed_removes_past_and_closed_entries():
+    today = date(2026, 12, 16)
+    items = {
+        "active": {"id": "active", "status": "open", "deadline": "2026-12-20", "event_dates": ["2026-12-25"]},
+        "expired_deadline": {"id": "expired_deadline", "status": "open", "deadline": "2026-12-15", "event_dates": ["2026-12-20"]},
+        "expired_events": {"id": "expired_events", "status": "open", "deadline": None, "event_dates": ["2026-12-10", "2026-12-14"]},
+        "closed_item": {"id": "closed_item", "status": "closed", "deadline": "2026-12-30", "event_dates": ["2027-01-10"]},
+        "no_dates_open": {"id": "no_dates_open", "status": "open", "deadline": None, "event_dates": []},
+    }
+    catalog = {
+        "urls": {
+            "active": {"url": "https://example.test/active", "status": "open"},
+            "expired_deadline": {"url": "https://example.test/expired_deadline", "status": "open"},
+            "expired_events": {"url": "https://example.test/expired_events", "status": "open"},
+            "closed_item": {"url": "https://example.test/closed_item", "status": "closed"},
+            "no_dates_open": {"url": "https://example.test/no_dates_open", "status": "open"},
+            "orphan_closed": {"url": "https://example.test/orphan_closed", "status": "closed"},
+            "orphan_open": {"url": "https://example.test/orphan_open", "status": "open"},
+        }
+    }
+
+    pruned_items, pruned_catalog = prune_expired_and_closed(catalog, items, today, grace_days=0)
+
+    assert pruned_items == 3
+    assert pruned_catalog == 4
+    assert sorted(items.keys()) == ["active", "no_dates_open"]
+    assert sorted(catalog["urls"].keys()) == ["active", "no_dates_open", "orphan_open"]
+
+
+def test_prune_respects_grace_days():
+    today = date(2026, 12, 16)
+    items = {
+        "recent_expired": {"id": "recent_expired", "status": "open", "deadline": "2026-12-14"},
+        "old_expired": {"id": "old_expired", "status": "open", "deadline": "2026-12-01"},
+    }
+    catalog = {
+        "urls": {
+            "recent_expired": {"url": "https://example.test/recent"},
+            "old_expired": {"url": "https://example.test/old"},
+        }
+    }
+
+    pruned_items, pruned_catalog = prune_expired_and_closed(catalog, items, today, grace_days=7)
+
+    assert pruned_items == 1
+    assert pruned_catalog == 1
+    assert list(items.keys()) == ["recent_expired"]
+    assert list(catalog["urls"].keys()) == ["recent_expired"]

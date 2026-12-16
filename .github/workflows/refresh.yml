@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 20
+          fetch-depth: 5
       - name: Sync latest data before refresh
         run: git pull --rebase origin "${GITHUB_REF_NAME}"
       - uses: actions/setup-python@v5
